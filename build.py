@@ -19,6 +19,24 @@ BASE = sys.argv[sys.argv.index("--base") + 1].rstrip("/") if "--base" in sys.arg
 AUTHOR = {"name": "Isamu Kita", "initials": "IK",
           "bio": "Educator in Tagawa, Fukuoka. Taught at a Japanese public elementary school from 2018 and a public high school from 2021, and runs Local Education, a nonprofit for community-based learning."}
 TOPICS = ["Routines", "Tokkatsu", "School lunch", "Daily routines"]
+CONF = json.loads((ROOT / "site.json").read_text()) if (ROOT / "site.json").exists() else {}
+
+def signup(context="home"):
+    fid = CONF.get("kit_form_id", "").strip()
+    head = {"home": "Get a free printable every month",
+            "article": "Liked this? Get the next guide and a free printable by email",
+            "printable": "Want more templates like this one?"}[context]
+    if fid:
+        form = (f'<form class="su-form" action="https://app.convertkit.com/forms/{esc(fid)}/subscriptions" method="post">'
+                '<label class="sr" for="su-email">Email address</label>'
+                '<input id="su-email" type="email" name="email_address" required placeholder="you@school.org" autocomplete="email">'
+                '<button class="btn" type="submit">Send me the printables</button></form>')
+    else:
+        form = '<p class="su-soon">Email sign-up opens soon.</p>'
+    return (f'<aside class="signup"><div><p class="kicker">Free for teachers</p><h2>{head}</h2>'
+            '<p>One short email a month: a new guide to a Japanese classroom practice and a printable you can use straight away. Unsubscribe any time.</p></div>'
+            f'<div>{form}<p class="su-fine">We only use your email to send these letters. See our <a href="privacy.html">privacy policy</a>.</p></div></aside>')
+
 PRINTABLES = {"class-meeting-template": ("Class Meeting Template", "A one-page plan for a student-chaired class meeting, plus a record sheet.")}
 
 def esc(s): return html.escape(str(s), quote=True)
@@ -56,7 +74,7 @@ def page(title, desc, body, canonical, extra_head="", image=""):
 <nav class="scroll">{nav}<a class="free" href="index.html#printables">Free printables</a><a href="about.html">About</a></nav></header>
 {body}
 <footer class="foot"><div><strong>{SITE}</strong><p>{TAGLINE} Every article lists its sources; if you spot an error, tell us and we will fix it.</p></div>
-<nav><a href="index.html">Home</a><a href="index.html#printables">Free printables</a><a href="about.html">About</a><a href="feed.xml">RSS</a></nav></footer>
+<nav><a href="index.html">Home</a><a href="index.html#printables">Free printables</a><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="feed.xml">RSS</a></nav></footer>
 </body></html>"""
 
 def card(p, big=False):
@@ -100,6 +118,7 @@ def build(pins=True):
 <div class="hero-art">{cover(p)}</div>
 <div class="band body"><nav class="toc"><b>In this article</b>{toc}</nav>
 <div class="prose">{pb}{p['body']}{pb}{author_box()}
+{signup("article")}
 <p class="pinit">Saving ideas on Pinterest? <a href="pins/{p['slug']}.png">Open the pin image</a> for this article.</p></div></div>
 <section class="band more-reads"><h2>Keep reading</h2><div class="cards">{related}</div></section></main>"""
         (DIST / f"{p['slug']}.html").write_text(page(f"{p['title']} | {SITE}", p["description"], body, f"{BASE}/{p['slug']}.html",
@@ -112,7 +131,7 @@ def build(pins=True):
 
     for key, (t, d) in PRINTABLES.items():
         frag = (ROOT / "printables" / f"{key}.html").read_text(encoding="utf-8")
-        (DIST / f"{key}.html").write_text(page(f"{t} (Free Printable) | {SITE}", d, frag, f"{BASE}/{key}.html"), encoding="utf-8")
+        (DIST / f"{key}.html").write_text(page(f"{t} (Free Printable) | {SITE}", d, frag.replace("</main>", '<div class="noprint">' + signup("printable") + "</div></main>"), f"{BASE}/{key}.html"), encoding="utf-8")
 
     feat, rest = posts[0], posts[1:]
     chips = '<button class="chip on" data-f="all">All</button>' + "".join(f'<button class="chip" data-f="{esc(t)}">{esc(t)}</button>' for t in sorted({p["tag"] for p in posts}))
@@ -142,6 +161,7 @@ def build(pins=True):
 <div class="feat-txt"><p class="kicker">Start here · {esc(feat['tag'])}</p><h2>{esc(feat['title'])}</h2><p>{esc(feat['description'])}</p><span class="more">{feat['minutes']} min read →</span></div></a></section>
 """
     home += f"""<section class="band printables" id="printables"><div><h2>Free printables</h2><p>Templates you can use in your class tomorrow. No sign-up needed.</p></div><div class="plist">{prints}</div></section>
+<section class="band">{signup("home")}</section>
 <section class="band list">{anchors}<div class="listhead"><h2>All articles</h2><div class="chips" role="group" aria-label="Filter by topic">{chips}</div></div>
 <div class="cards" id="grid">{''.join(card(p) for p in posts)}</div></section>
 <section class="band gallery"><div class="ghead"><p class="kicker">Inside a real Japanese classroom</p><h2>Photos from the author's own classroom</h2><p>Children's names have been blurred.</p></div><div class="gscroll">{gallery}</div></section>
@@ -165,7 +185,17 @@ cards.forEach(k=>k.hidden=!(f==='all'||k.dataset.topic===f))}}))}}</script>"""
 </div></section></main>"""
     (DIST / "about.html").write_text(page(f"About | {SITE}", TAGLINE, about, f"{BASE}/about.html"), encoding="utf-8")
 
-    urls = [f"{BASE}/", f"{BASE}/about.html"] + [f"{BASE}/{k}.html" for k in PRINTABLES] + [f"{BASE}/{p['slug']}.html" for p in posts]
+    privacy = f"""<main class="article"><div class="head band"><h1>Privacy policy</h1><p class="meta">Last updated: 10 December 2026</p></div><div class="band"><div class="prose" style="max-width:720px;margin:0 auto">
+<p>{SITE} is run by Local Education, a general incorporated association based in Tagawa, Fukuoka, Japan.</p>
+<h2>What we collect</h2><p>If you sign up for our emails, we collect your email address. We do not ask for any other personal information. The site itself does not use advertising cookies.</p>
+<h2>How we use it</h2><p>We use your email address only to send you our newsletter and the free printables you asked for. We never sell or share it with anyone else.</p>
+<h2>Where it is stored</h2><p>Email addresses are stored by our email service, Kit (kit.com), which sends the emails on our behalf.</p>
+<h2>Unsubscribing and deleting your data</h2><p>Every email has an unsubscribe link. To have your address deleted completely, email us at info.localeducation@gmail.com.</p>
+<h2>Photos</h2><p>Photos from the author's classroom are published with children's names blurred and without children's faces.</p>
+<h2>Contact</h2><p>Local Education, 558-3-A202 Ita, Tagawa, Fukuoka 825-0002, Japan. info.localeducation@gmail.com</p></div></div></main>"""
+    (DIST / "privacy.html").write_text(page(f"Privacy policy | {SITE}", "How The Japanese Classroom handles your data.", privacy, f"{BASE}/privacy.html"), encoding="utf-8")
+
+    urls = [f"{BASE}/", f"{BASE}/about.html", f"{BASE}/privacy.html"] + [f"{BASE}/{k}.html" for k in PRINTABLES] + [f"{BASE}/{p['slug']}.html" for p in posts]
     (DIST / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")

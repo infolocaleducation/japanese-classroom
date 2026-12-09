@@ -128,3 +128,11 @@ a:hover .art svg{transform:scale(1.03)}
 .about-grid h2{font-size:clamp(28px,2.6vw,36px);margin:0 0 14px}.about-grid p{color:var(--muted)}
 .about-grid .author{flex-direction:column;align-items:flex-start;border:0;padding:0;margin:0}
 @media(max-width:900px){.about-hero,.about-grid{grid-template-columns:1fr}}
+.signup{max-width:1440px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 56px;align-items:center;padding:clamp(28px,4vw,48px);background:var(--panel);border-radius:4px;border-top:4px solid var(--seal)}
+.signup h2{font-size:clamp(30px,3.4vw,46px);margin:0 0 12px}.signup p{color:var(--muted);margin:0}
+.su-form{display:flex;flex-wrap:wrap;gap:10px}.su-form input{flex:1 1 220px;min-height:48px;font:16px Inter,sans-serif;padding:0 16px;border:1px solid var(--line);border-radius:99px;background:var(--bg);color:var(--ink)}
+.su-form input:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
+.su-soon{font-weight:600;color:var(--ink)!important}.su-fine{font-size:13px;margin-top:12px!important}.su-fine a{color:inherit}
+.prose .signup{grid-template-columns:1fr;margin:40px 0}.prose .signup h2{font-size:30px;margin-top:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:900px){.signup{grid-template-columns:1fr}}
