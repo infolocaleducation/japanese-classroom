@@ -1,0 +1,116 @@
+/* VOICE: calm, cultured, generous; an editorial magazine a teacher is proud to share.
+   IDEA: a Japanese print magazine: big serif headlines, a hanko seal as the only red, vertical Japanese type.
+   PICTURE: the author's portrait in the first screen; each article gets a poster cover (topic colour + large mincho kanji + seal).
+   COLOUR and TYPE: white paper, sumi ink, vermilion seal, indigo support; Instrument Serif display, Inter body, Shippori Mincho for Japanese.
+   LAYOUT: asymmetric hero (headline left, tall portrait right), a moving strip of Japanese terms, featured story, 3-column grid. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111111);--ink:light-dark(#141414,#efece6);--muted:light-dark(#5c5c5c,#a8a49c);--line:light-dark(#e6e3dd,#2a2a2a);--panel:light-dark(#f4f2ee,#1a1a1a);--seal:#d6402b;--ai:#22305a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+[lang=ja],.mark{font-family:"Shippori Mincho B1",serif}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--seal);outline-offset:3px}
+img{display:block;max-width:100%;height:auto}svg{display:block;width:100%;height:auto}
+.band{padding:clamp(40px,6vw,96px) max(5vw,18px)}
+.kicker{font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--seal);margin:0 0 14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.top{position:sticky;top:0;z-index:5;display:flex;gap:8px 32px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:14px max(5vw,18px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:400 24px/1 "Instrument Serif",serif}
+.mark{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:3px;background:var(--seal);color:#fff;font-size:16px;font-weight:800}
+.top nav{display:flex;gap:4px 24px;overflow-x:auto;white-space:nowrap;font-size:15px}.top nav a{text-decoration:none;padding:8px 0;flex:none;color:var(--muted)}.top nav a:hover{color:var(--ink)}.top nav a.free{color:var(--seal)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:var(--bg);font:600 15px Inter,sans-serif;text-decoration:none;padding:14px 26px;border-radius:99px;min-height:46px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--seal);color:#fff}
+.link{font-weight:600;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}.link:hover{color:var(--seal)}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end;padding:clamp(36px,6vw,88px) max(5vw,18px) clamp(36px,5vw,64px);max-width:1440px;margin:0 auto}
+.hero h1{font-size:clamp(52px,8.4vw,128px);margin:0;line-height:.95}
+.hero h1 i{color:var(--seal)}
+.intro{font-size:clamp(17px,1.5vw,20px);color:var(--muted);max-width:34em;margin:28px 0 30px}
+.ctas{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;margin:0}
+.portrait{position:relative;margin:0}
+.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;filter:saturate(.85)}
+.vert{position:absolute;top:18px;left:-44px;writing-mode:vertical-rl;font-size:22px;font-weight:800;letter-spacing:.2em;color:var(--ink)}
+.portrait figcaption{font-size:13px;color:var(--muted);margin-top:10px}
+
+.strip{overflow:hidden;border-block:1px solid var(--line);padding:18px 0}
+.track{display:flex;gap:56px;width:max-content;animation:slide 50s linear infinite}
+.track span{display:flex;gap:14px;align-items:baseline;font:400 26px "Instrument Serif",serif;white-space:nowrap}
+.track b{font-size:22px;color:var(--seal)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+.featured{max-width:1440px;margin:0 auto}
+.feat{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;text-decoration:none}
+.art{overflow:hidden;border-radius:4px}.art svg{transition:transform .6s ease}
+a:hover .art svg{transform:scale(1.03)}
+.feat h2{font-size:clamp(36px,4.4vw,64px);margin:0 0 16px}.feat p{color:var(--muted);margin:0 0 20px}
+.more{font-weight:600;font-size:15px}
+
+.printables{background:var(--ink);color:var(--bg);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:32px;align-items:center}
+.printables h2{font-size:clamp(40px,5vw,72px);margin:0 0 10px}.printables p{margin:0;opacity:.75}
+.plist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.pcard{display:grid;grid-template-columns:60px 1fr;gap:4px 18px;padding:22px;border-radius:4px;background:var(--bg);color:var(--ink);text-decoration:none;transition:transform .2s}
+.pcard:hover{transform:translateY(-3px)}
+.pcard b{font:400 26px/1.1 "Instrument Serif",serif;align-self:end}.pcard p{grid-column:2;color:var(--muted);font-size:15px;opacity:1}.pcard .more{grid-column:2;color:var(--seal)}
+.sheet-ico{grid-row:span 3;width:60px;height:78px;background:#fff;border:1px solid #bbb;border-radius:2px;padding:14px 9px;display:flex;flex-direction:column;gap:9px;position:relative}
+.sheet-ico i{height:3px;background:#ccc}.sheet-ico::after{content:"";position:absolute;right:7px;bottom:7px;width:16px;height:16px;background:var(--seal);border-radius:2px}
+
+.list{max-width:1440px;margin:0 auto}
+.listhead{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:end;justify-content:space-between;margin-bottom:32px;border-bottom:1px solid var(--line);padding-bottom:20px}.listhead h2{font-size:clamp(40px,5vw,64px);margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:500 14px Inter,sans-serif;padding:9px 16px;min-height:40px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:48px 32px}
+.card{display:flex;flex-direction:column;gap:16px;text-decoration:none}
+.card .txt{display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:30px;margin:0}.card p{margin:0;color:var(--muted);font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;font-weight:600}
+.tag{color:var(--muted)}.tag.free{color:var(--seal)}
+.card .more{color:var(--muted);font-weight:500;font-size:14px}
+
+.aboutband{max-width:1440px;margin:0 auto;display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;border-top:1px solid var(--line)}
+.aboutband img{aspect-ratio:1;object-fit:cover;object-position:top;border-radius:50%;filter:grayscale(1) contrast(1.05)}
+.aboutband h2{font-size:clamp(34px,4vw,56px);margin:0 0 16px}.aboutband p{color:var(--muted);max-width:40em}
+
+.author{display:flex;gap:18px;align-items:center;padding:24px 0;border-block:1px solid var(--line);margin:48px 0}
+.author p{margin:4px 0 0;font-size:15px;color:var(--muted)}.author b{font:400 24px "Instrument Serif",serif}
+.avatar{flex:none;width:72px;height:72px;border-radius:50%;object-fit:cover}
+.author.short{border:0;padding:0;margin:24px 0 0;gap:12px}.author.short .avatar{width:40px;height:40px}.author.short b{font:600 15px Inter,sans-serif}
+
+.article .head{max-width:1000px;margin:0 auto;padding-bottom:32px}
+.article h1{font-size:clamp(44px,6vw,88px);margin:8px 0 22px}
+.meta{color:var(--muted);font-size:14px;margin:0;display:flex;gap:14px;flex-wrap:wrap}.meta .tag{color:var(--seal);font-weight:600}
+.lede{font-size:clamp(18px,1.6vw,21px);color:var(--muted);margin:0;max-width:40em}
+.hero-art{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}.hero-art svg{border-radius:4px}
+.article .body{display:grid;grid-template-columns:220px minmax(0,700px);gap:64px;justify-content:center}
+.toc{position:sticky;top:96px;align-self:start;display:flex;flex-direction:column;gap:10px;font-size:14px}
+.toc b{font-weight:600;color:var(--ink);margin-bottom:4px}.toc a{text-decoration:none;color:var(--muted)}.toc a:hover{color:var(--seal)}
+.prose{font-size:18px}
+.prose h2{font-size:clamp(34px,3.4vw,46px);margin:64px 0 16px;scroll-margin-top:96px}
+.prose h3{font-size:28px}
+.prose strong{font-weight:600}.prose li{margin:8px 0}.prose em{color:var(--muted)}
+.prose p>strong:first-child{color:var(--ink)}
+.prose table{width:100%;border-collapse:collapse;margin:28px 0;font-size:16px}
+.prose th,.prose td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid var(--line)}.prose th{font-weight:600;border-bottom:2px solid var(--ink)}
+.prose a{color:inherit;text-decoration-color:var(--seal);text-underline-offset:4px}.prose a:hover{color:var(--seal)}
+.getit{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;padding:22px 24px;background:var(--panel);border-left:4px solid var(--seal);margin:32px 0}
+.getit .tag{font-size:13px;font-weight:600}.getit b{display:block;font:400 26px/1.15 "Instrument Serif",serif;margin-top:4px}.getit p{margin:4px 0 0;font-size:15px;color:var(--muted)}
+.pinit{font-size:14px;color:var(--muted)}
+.more-reads{background:var(--panel)}.more-reads h2{font-size:clamp(36px,4vw,56px);margin:0 auto 32px;max-width:1440px}.more-reads .cards{max-width:1440px;margin:0 auto}
+
+.printable{max-width:860px;margin:0 auto}
+.printable h1{font-size:clamp(44px,6vw,80px);margin:8px 0 18px}
+.sheet{border:1px solid #bbb;border-radius:2px;padding:32px;margin:28px 0;background:#fff;color:#141414}
+.sheet h2{margin:0 0 16px;font-size:34px}.sheet h3{font:600 15px Inter,sans-serif;margin:20px 0 6px}
+.row{display:grid;grid-template-columns:auto 1fr auto 1fr;gap:8px 12px;margin:8px 0;align-items:end;font-size:15px}.row i{border-bottom:1px solid #999;height:24px}
+.box{border:1px solid #aaa;min-height:70px}.box.tall{min-height:56px}.box.lines{min-height:200px;background:repeating-linear-gradient(#fff 0 31px,#ddd 31px 32px)}
+.flow{padding-left:22px;font-size:16px}.flow li{margin:8px 0}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.checks{font-size:16px}
+
+.foot{border-top:1px solid var(--line);padding:48px max(5vw,18px);font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:20px 48px;justify-content:space-between}
+.foot p{margin:8px 0 0;max-width:44em}.foot strong{color:var(--ink);font:400 26px "Instrument Serif",serif}.foot nav{display:flex;flex-wrap:wrap;gap:8px 24px}.foot nav a{padding:6px 0;text-decoration:none}
+
+@media(max-width:900px){.hero{grid-template-columns:1fr}.portrait{max-width:420px;margin-left:44px}.feat{grid-template-columns:1fr}.printables{grid-template-columns:1fr}.article .body{grid-template-columns:1fr;gap:16px}.toc{position:static;padding:18px 20px;background:var(--panel)}.aboutband{grid-template-columns:1fr}.aboutband img{max-width:200px}}
+@media(max-width:600px){.vert{font-size:17px;left:-32px}.portrait{margin-left:34px}.track span{font-size:21px}.prose table{font-size:14px}.prose th,.prose td{display:block;padding:4px 0;border:0}.prose tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}.prose thead{display:none}.prose td:first-child{font-weight:600}.row{grid-template-columns:auto 1fr}.grid3{grid-template-columns:1fr}.sheet{padding:20px}}
+@media print{.top,.foot,.noprint{display:none}.band{padding:0}.sheet{break-after:page;border:0;margin:0}}
+.photo{margin:36px 0}.photo img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px}.photo figcaption{font-size:13px;color:var(--muted);margin-top:8px}.photo a{color:inherit}

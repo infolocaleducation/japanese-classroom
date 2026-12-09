@@ -1,0 +1,34 @@
+name: Build and publish
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update && sudo apt-get install -y librsvg2-bin fonts-noto-cjk && pip install markdown
+      - name: Pick photos from Unsplash
+        env: { UNSPLASH_ACCESS_KEY: "${{ secrets.UNSPLASH_ACCESS_KEY }}" }
+        run: python photos.py
+      - name: Save photo choices
+        run: |
+          git config user.name "site-bot"; git config user.email "site-bot@users.noreply.github.com"
+          git add photos.json && git commit -m "Update photo choices [skip ci]" && git push || echo "no photo changes"
+      - run: python build.py --base "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: { name: github-pages }
+    steps:
+      - uses: actions/deploy-pages@v4

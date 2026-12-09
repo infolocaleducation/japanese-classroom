@@ -1,0 +1,154 @@
+#!/usr/bin/env python3
+"""Static site builder for The Japanese Classroom.
+
+content/*.md      articles with front matter (title, description, date, tag, minutes, kanji, icon, short, printable)
+printables/*.html printable pages (body fragments)
+-> dist/: pages, cover art (inline SVG), Pinterest pins (dist/pins/*.png), sitemap.xml, robots.txt, feed.xml
+Usage: python3 build.py [--base https://example.com] [--no-pins]
+"""
+import html, json, re, sys, shutil, subprocess
+from pathlib import Path
+import markdown
+from covers import cover
+
+ROOT = Path(__file__).parent
+CONTENT, DIST = ROOT / "content", ROOT / "dist"
+SITE = "The Japanese Classroom"
+TAGLINE = "Japanese classroom routines, explained for teachers everywhere."
+BASE = sys.argv[sys.argv.index("--base") + 1].rstrip("/") if "--base" in sys.argv else "https://example.com"
+AUTHOR = {"name": "Isamu Kita", "initials": "IK",
+          "bio": "Educator in Tagawa, Fukuoka. Taught at a Japanese public elementary school from 2018 and a public high school from 2021, and runs Local Education, a nonprofit for community-based learning."}
+TOPICS = ["Routines", "Tokkatsu", "School lunch", "Daily routines"]
+PRINTABLES = {"class-meeting-template": ("Class Meeting Template", "A one-page plan for a student-chaired class meeting, plus a record sheet.")}
+
+def esc(s): return html.escape(str(s), quote=True)
+
+def parse(path):
+    m = re.match(r"---\n(.*?)\n---\n(.*)", path.read_text(encoding="utf-8"), re.S)
+    meta = dict(line.split(": ", 1) for line in m.group(1).splitlines() if ": " in line)
+    meta["slug"] = path.stem
+    body = markdown.markdown(m.group(2), extensions=["tables"])
+    toc = []
+    def anchor(mt):
+        text = re.sub("<.*?>", "", mt.group(1)); aid = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+        toc.append((aid, text)); return f'<h2 id="{aid}">{mt.group(1)}</h2>'
+    meta["body"] = re.sub(r"<h2>(.*?)</h2>", anchor, body)
+    meta["toc"] = [t for t in toc if t[1] != "Sources"]
+    return meta
+
+def page(title, desc, body, canonical, extra_head="", image=""):
+    og_img = f'<meta property="og:image" content="{BASE}/{image}">' if image else ""
+    nav = "".join(f'<a href="index.html#{re.sub(r"[^a-z]+","-",t.lower())}">{t}</a>' for t in ["Routines", "Tokkatsu", "School lunch"])
+    return f"""<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)}</title>
+<meta name="claude:search" content="An English-language magazine-style website for teachers outside Japan about Japanese classroom routines such as class meetings, student cleaning and school lunch duty. Readers browse illustrated article cards by topic, read practical guides with sources, and print free classroom templates. Chalkboard-green illustrations with chalk-yellow accents; a teaching blog or resource site.">
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{canonical}">
+<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="article">{og_img}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Shippori+Mincho+B1:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="{SITE}" href="feed.xml">
+{extra_head}</head><body>
+<header class="top"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">教</span><span>The Japanese <i>Classroom</i></span></a>
+<nav class="scroll">{nav}<a class="free" href="index.html#printables">Free printables</a><a href="about.html">About</a></nav></header>
+{body}
+<footer class="foot"><div><strong>{SITE}</strong><p>{TAGLINE} Every article lists its sources; if you spot an error, tell us and we will fix it.</p></div>
+<nav><a href="index.html">Home</a><a href="index.html#printables">Free printables</a><a href="about.html">About</a><a href="feed.xml">RSS</a></nav></footer>
+</body></html>"""
+
+def card(p, big=False):
+    return f"""<a class="card{' big' if big else ''}" href="{p['slug']}.html" data-topic="{esc(p['tag'])}"><div class="art">{cover(p)}</div>
+<div class="txt"><div class="tags"><span class="tag">{esc(p['tag'])}</span>{'<span class="tag free">Free printable</span>' if p.get('printable') else ''}</div>
+<h3>{esc(p['title'])}</h3>{f"<p>{esc(p['description'])}</p>" if big else ''}<span class="more">{p['minutes']} min read</span></div></a>"""
+
+def author_box(short=False):
+    a = AUTHOR
+    return f"""<div class="author{' short' if short else ''}"><img class="avatar" src="img/isamu-kita-face.jpg" alt="{a['name']}" width="120" height="120"><div><b>{a['name']}</b>{'' if short else f"<p>{esc(a['bio'])}</p>"}</div></div>"""
+
+def printable_box(key):
+    t, d = PRINTABLES[key]
+    return f"""<aside class="getit"><div><span class="tag free">Free printable</span><b>{t}</b><p>{d}</p></div><a class="btn" href="{key}.html">Get the template</a></aside>"""
+
+def build(pins=True):
+    if DIST.exists(): shutil.rmtree(DIST)
+    (DIST / "pins").mkdir(parents=True)
+    shutil.copy(ROOT / "style.css", DIST / "style.css"); shutil.copytree(ROOT / "img", DIST / "img")
+    photos = json.loads((ROOT / "photos.json").read_text()) if (ROOT / "photos.json").exists() else {}
+    posts = sorted((parse(p) for p in CONTENT.glob("*.md")), key=lambda p: (p["date"], p["title"]), reverse=True)
+
+    for p in posts:
+        ld = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": p["title"], "description": p["description"],
+                         "datePublished": p["date"], "author": {"@type": "Person", "name": AUTHOR["name"]},
+                         "image": f"{BASE}/pins/{p['slug']}.png", "publisher": {"@type": "Organization", "name": SITE}})
+        toc = "".join(f'<a href="#{i}">{esc(t)}</a>' for i, t in p["toc"])
+        related = "".join(card(q) for q in posts if q is not p)[:99999]
+        pb = printable_box(p["printable"]) if p.get("printable") else ""
+        ph = photos.get(p["slug"])
+        if ph:
+            fig = (f'<figure class="photo"><img src="{esc(ph["url"])}" alt="{esc(ph["alt"])}" loading="lazy" style="background:{esc(ph["color"])}">'
+                   f'<figcaption>Photo by <a href="{esc(ph["profile"])}">{esc(ph["name"])}</a> on <a href="{esc(ph["unsplash"])}">Unsplash</a></figcaption></figure>')
+            p["body"] = p["body"].replace("</p>", "</p>" + fig, 1)
+        body = f"""<main class="article"><div class="head band"><p class="meta"><span class="tag">{esc(p['tag'])}</span>{p['minutes']} min read · {p['date']}</p>
+<h1>{esc(p['title'])}</h1><p class="lede">{esc(p['description'])}</p>{author_box(short=True)}</div>
+<div class="hero-art">{cover(p)}</div>
+<div class="band body"><nav class="toc"><b>In this article</b>{toc}</nav>
+<div class="prose">{pb}{p['body']}{pb}{author_box()}
+<p class="pinit">Saving ideas on Pinterest? <a href="pins/{p['slug']}.png">Open the pin image</a> for this article.</p></div></div>
+<section class="band more-reads"><h2>Keep reading</h2><div class="cards">{related}</div></section></main>"""
+        (DIST / f"{p['slug']}.html").write_text(page(f"{p['title']} | {SITE}", p["description"], body, f"{BASE}/{p['slug']}.html",
+            f'<script type="application/ld+json">{ld}</script>\n', f"pins/{p['slug']}.png"), encoding="utf-8")
+        if pins:
+            svg = DIST / "pins" / f"{p['slug']}.svg"
+            svg.write_text(cover(p, 1000, 1500), encoding="utf-8")
+            subprocess.run(["rsvg-convert", "-w", "1000", "-o", str(svg.with_suffix(".png")), str(svg)], check=True)
+            svg.unlink()
+
+    for key, (t, d) in PRINTABLES.items():
+        frag = (ROOT / "printables" / f"{key}.html").read_text(encoding="utf-8")
+        (DIST / f"{key}.html").write_text(page(f"{t} (Free Printable) | {SITE}", d, frag, f"{BASE}/{key}.html"), encoding="utf-8")
+
+    feat, rest = posts[0], posts[1:]
+    chips = '<button class="chip on" data-f="all">All</button>' + "".join(f'<button class="chip" data-f="{esc(t)}">{esc(t)}</button>' for t in sorted({p["tag"] for p in posts}))
+    anchors = "".join(f'<span id="{re.sub(r"[^a-z]+","-",t.lower())}"></span>' for t in ["Routines", "Tokkatsu", "School lunch"])
+    prints = "".join(f'<a class="pcard" href="{k}.html"><span class="sheet-ico" aria-hidden="true"><i></i><i></i><i></i></span><b>{t}</b><p>{d}</p><span class="more">Print it free</span></a>' for k, (t, d) in PRINTABLES.items())
+    terms = [("学級会","Class meetings"),("給食","School lunch"),("掃除","Cleaning time"),("日直","Daily leaders"),("班","Small groups"),("係活動","Class jobs"),("振り返り","Reflection"),("運動会","Sports day")]
+    strip = "".join(f"<span><b lang=ja>{j}</b>{e}</span>" for j, e in terms)
+    home = f"""<section class="hero"><div class="hero-copy"><p class="kicker">For teachers everywhere</p>
+<h1>Lessons from the <i>Japanese</i> classroom</h1>
+<p class="intro">How Japanese schools teach children to run their own class: class meetings, cleaning time, lunch duty. Practical guides with sources, and free printables to try it next week.</p>
+<p class="ctas"><a class="btn" href="{feat['slug']}.html">Read the guide</a><a class="link" href="#printables">Free printables →</a></p></div>
+<figure class="portrait"><img src="img/isamu-kita.jpg" alt="{AUTHOR['name']} speaking to a group" width="880" height="1100"><span class="vert" lang="ja" aria-hidden="true">日本の教室から</span>
+<figcaption>{AUTHOR['name']}, teacher in Fukuoka, Japan</figcaption></figure></section>
+<div class="strip" aria-hidden="true"><div class="track">{strip}{strip}</div></div>
+<section class="band featured"><a class="feat" href="{feat['slug']}.html"><div class="art">{cover(feat)}</div>
+<div class="feat-txt"><p class="kicker">Start here · {esc(feat['tag'])}</p><h2>{esc(feat['title'])}</h2><p>{esc(feat['description'])}</p><span class="more">{feat['minutes']} min read →</span></div></a></section>
+"""
+    home += f"""<section class="band printables" id="printables"><div><h2>Free printables</h2><p>Templates you can use in your class tomorrow. No sign-up needed.</p></div><div class="plist">{prints}</div></section>
+<section class="band list">{anchors}<div class="listhead"><h2>All articles</h2><div class="chips" role="group" aria-label="Filter by topic">{chips}</div></div>
+<div class="cards" id="grid">{''.join(card(p) for p in posts)}</div></section>
+<section class="band aboutband"><img src="img/isamu-kita.jpg" alt="" width="880" height="1100"><div><p class="kicker">Who writes this</p><h2>A teacher in a small Japanese city, writing for teachers everywhere</h2><p>{esc(AUTHOR['bio'])}</p><a class="link" href="about.html">About this site →</a></div></section>
+<script>{{const cs=document.querySelectorAll('.chip'),cards=document.querySelectorAll('#grid .card');
+cs.forEach(c=>c.addEventListener('click',()=>{{cs.forEach(x=>x.classList.toggle('on',x===c));const f=c.dataset.f;
+cards.forEach(k=>k.hidden=!(f==='all'||k.dataset.topic===f))}}))}}</script>"""
+    (DIST / "index.html").write_text(page(f"{SITE}: Japanese classroom routines for teachers", TAGLINE, home, f"{BASE}/"), encoding="utf-8")
+
+    about = f"""<main class="article"><div class="head band"><h1>About this site</h1></div><div class="band body"><div class="prose">
+{author_box()}
+<p>{SITE} explains everyday practices from Japanese schools for teachers and school leaders in other countries.</p>
+<p>Japanese education is often described abroad through a few viral clips. Here you will find what each practice actually involves, what it is designed to teach, what the research and official sources say, and how to adapt it to a classroom outside Japan.</p>
+<p>Articles draw on Japan's national curriculum (the Course of Study), publications from the Ministry of Education (MEXT) and JICA, and academic research. Every article lists its sources.</p></div></div></main>"""
+    (DIST / "about.html").write_text(page(f"About | {SITE}", TAGLINE, about, f"{BASE}/about.html"), encoding="utf-8")
+
+    urls = [f"{BASE}/", f"{BASE}/about.html"] + [f"{BASE}/{k}.html" for k in PRINTABLES] + [f"{BASE}/{p['slug']}.html" for p in posts]
+    (DIST / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
+    (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
+    items = "".join(f"<item><title>{esc(p['title'])}</title><link>{BASE}/{p['slug']}.html</link><description>{esc(p['description'])}</description></item>" for p in posts)
+    (DIST / "feed.xml").write_text(f'<?xml version="1.0"?><rss version="2.0"><channel><title>{SITE}</title><link>{BASE}/</link><description>{TAGLINE}</description>{items}</channel></rss>')
+    print(f"Built {len(posts)} articles, {len(PRINTABLES)} printables -> {DIST}")
+
+if __name__ == "__main__":
+    build(pins="--no-pins" not in sys.argv)
