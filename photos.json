@@ -1,0 +1,34 @@
+{
+ "japanese-classroom-routines": {
+  "url": "https://images.unsplash.com/photo-1617721928610-4d953b81bba8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU3OTk2fDB8MXxzZWFyY2h8MXx8amFwYW5lc2UlMjBzY2hvb2wlMjBjbGFzc3Jvb20lMjBkZXNrc3xlbnwxfDB8fHwxNzk2ODI1MzA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "alt": "brown wooden table and chairs",
+  "name": "urusy",
+  "profile": "https://unsplash.com/@urusy?utm_source=japanese_classroom_site&utm_medium=referral",
+  "unsplash": "https://unsplash.com/?utm_source=japanese_classroom_site&utm_medium=referral",
+  "color": "#262626"
+ },
+ "japanese-school-lunch-kyushoku": {
+  "url": "https://images.unsplash.com/photo-1616645258469-ec681c17f3ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU3OTk2fDB8MXxzZWFyY2h8MXx8amFwYW5lc2UlMjBzY2hvb2wlMjBsdW5jaCUyMHRyYXl8ZW58MXwwfHx8MTc5NjgyNTMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "alt": "rice with meat and vegetable dish",
+  "name": "Ferks Guare",
+  "profile": "https://unsplash.com/@ferksguare?utm_source=japanese_classroom_site&utm_medium=referral",
+  "unsplash": "https://unsplash.com/?utm_source=japanese_classroom_site&utm_medium=referral",
+  "color": "#d9d9d9"
+ },
+ "japanese-students-clean-school": {
+  "url": "https://images.unsplash.com/photo-1495433923968-85c6751d2df6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU3OTk2fDB8MXxzZWFyY2h8MXx8c2Nob29sJTIwaGFsbHdheSUyMGNsZWFuaW5nJTIwYnJvb218ZW58MXwwfHx8MTc5NjgyNTMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "alt": "white and gray hallway",
+  "name": "Quilia",
+  "profile": "https://unsplash.com/@heyquilia?utm_source=japanese_classroom_site&utm_medium=referral",
+  "unsplash": "https://unsplash.com/?utm_source=japanese_classroom_site&utm_medium=referral",
+  "color": "#8c7359"
+ },
+ "what-is-tokkatsu": {
+  "url": "https://images.unsplash.com/photo-1617721926586-4eecce739745?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU3OTk2fDB8MXxzZWFyY2h8MXx8amFwYW5lc2UlMjBlbGVtZW50YXJ5JTIwc2Nob29sJTIwY2xhc3Nyb29tfGVufDF8MHx8fDE3OTY4MjUzMDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "alt": "Rows of wooden desks and chairs in a traditional Japanese classroom with a blackboard",
+  "name": "urusy",
+  "profile": "https://unsplash.com/@urusy?utm_source=japanese_classroom_site&utm_medium=referral",
+  "unsplash": "https://unsplash.com/?utm_source=japanese_classroom_site&utm_medium=referral",
+  "color": "#260c0c"
+ }
+}
