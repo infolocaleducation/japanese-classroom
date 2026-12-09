@@ -116,12 +116,18 @@ def build(pins=True):
     prints = "".join(f'<a class="pcard" href="{k}.html"><span class="sheet-ico" aria-hidden="true"><i></i><i></i><i></i></span><b>{t}</b><p>{d}</p><span class="more">Print it free</span></a>' for k, (t, d) in PRINTABLES.items())
     terms = [("学級会","Class meetings"),("給食","School lunch"),("掃除","Cleaning time"),("日直","Daily leaders"),("班","Small groups"),("係活動","Class jobs"),("振り返り","Reflection"),("運動会","Sports day")]
     strip = "".join(f"<span><b lang=ja>{j}</b>{e}</span>" for j, e in terms)
+    hp = photos.get("what-is-tokkatsu")
+    if hp:
+        hero_fig = (f'<figure class="portrait"><img src="{esc(hp["url"])}" alt="{esc(hp["alt"])}" style="background:{esc(hp["color"])}">'
+                    f'<span class="vert" lang="ja" aria-hidden="true">日本の教室から</span>'
+                    f'<figcaption>Photo by <a href="{esc(hp["profile"])}">{esc(hp["name"])}</a> on <a href="{esc(hp["unsplash"])}">Unsplash</a></figcaption></figure>')
+    else:
+        hero_fig = f'<figure class="portrait"><div class="art">{cover(feat, 1000, 1250)}</div><span class="vert" lang="ja" aria-hidden="true">日本の教室から</span></figure>'
     home = f"""<section class="hero"><div class="hero-copy"><p class="kicker">For teachers everywhere</p>
 <h1>Lessons from the <i>Japanese</i> classroom</h1>
 <p class="intro">How Japanese schools teach children to run their own class: class meetings, cleaning time, lunch duty. Practical guides with sources, and free printables to try it next week.</p>
 <p class="ctas"><a class="btn" href="{feat['slug']}.html">Read the guide</a><a class="link" href="#printables">Free printables →</a></p></div>
-<figure class="portrait"><img src="img/isamu-kita.jpg" alt="{AUTHOR['name']} speaking to a group" width="880" height="1100"><span class="vert" lang="ja" aria-hidden="true">日本の教室から</span>
-<figcaption>{AUTHOR['name']}, teacher in Fukuoka, Japan</figcaption></figure></section>
+{hero_fig}</section>
 <div class="strip" aria-hidden="true"><div class="track">{strip}{strip}</div></div>
 <section class="band featured"><a class="feat" href="{feat['slug']}.html"><div class="art">{cover(feat)}</div>
 <div class="feat-txt"><p class="kicker">Start here · {esc(feat['tag'])}</p><h2>{esc(feat['title'])}</h2><p>{esc(feat['description'])}</p><span class="more">{feat['minutes']} min read →</span></div></a></section>

@@ -114,3 +114,4 @@ a:hover .art svg{transform:scale(1.03)}
 @media(max-width:600px){.vert{font-size:17px;left:-32px}.portrait{margin-left:34px}.track span{font-size:21px}.prose table{font-size:14px}.prose th,.prose td{display:block;padding:4px 0;border:0}.prose tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}.prose thead{display:none}.prose td:first-child{font-weight:600}.row{grid-template-columns:auto 1fr}.grid3{grid-template-columns:1fr}.sheet{padding:20px}}
 @media print{.top,.foot,.noprint{display:none}.band{padding:0}.sheet{break-after:page;border:0;margin:0}}
 .photo{margin:36px 0}.photo img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px}.photo figcaption{font-size:13px;color:var(--muted);margin-top:8px}.photo a{color:inherit}
+.portrait figcaption a{color:inherit}
