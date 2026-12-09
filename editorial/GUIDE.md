@@ -40,6 +40,12 @@ photo_query: 3–5 English words for an Unsplash photo search (no people's names
 ---
 ```
 Optional: `printable: class-meeting-template` if that printable fits.
+Optional own photo (preferred over Unsplash when one fits — see editorial/photos.md):
+```
+photo: img/classroom/<file>.jpg
+photo_alt: short description
+photo_caption: factual caption based only on the photos.md description
+```
 
 ## After writing
 

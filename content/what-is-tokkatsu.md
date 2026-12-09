@@ -9,6 +9,9 @@ icon: star
 short: What Is Tokkatsu?
 printable: class-meeting-template
 photo_query: japanese elementary school classroom
+photo: img/classroom/class-meeting-board.jpg
+photo_alt: Blackboard notes from a class meeting in a Japanese elementary school
+photo_caption: Class meeting notes on the blackboard: the topic, the reason for the proposal and the rules the children agreed, with the class goal poster above. Names are blurred.
 ---
 
 If you have seen videos of Japanese children serving lunch to their classmates or cleaning their own classrooms, you have already seen tokkatsu. Most people outside Japan just don't know the name.
@@ -50,6 +53,9 @@ Many SEL programmes are lessons *about* skills: a worksheet on empathy, a role-p
 ## Try it: a 30-minute class meeting
 
 The class meeting is the easiest part of tokkatsu to bring into any classroom. A simple version:
+
+![A poster showing the week before a class meeting](img/classroom/class-meeting-flow-poster.jpg)
+*In this classroom, a poster set out the week before each class meeting: Monday, choose the topic; Tuesday, share roles and plan the discussion; Wednesday, announce the meeting and hand out notes; Thursday, check the plan; Friday, hold the meeting. The following week, the class prepares and carries out what it decided.*
 
 1. **Collect topics in advance.** Put up a box or a board where students post problems or ideas for the class ("The line for the pencil sharpener is too long", "Can we have a class party at the end of term?").
 2. **Let students choose and prepare the topic.** A small planning committee of students picks one topic and writes the question to decide.

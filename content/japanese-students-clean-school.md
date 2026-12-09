@@ -8,6 +8,9 @@ kanji: 掃除
 icon: broom
 short: Why Students Clean Their School
 photo_query: school hallway cleaning broom
+photo: img/classroom/cleaning-cupboard.jpg
+photo_alt: A classroom cleaning cupboard with brooms, dustpans and buckets
+photo_caption: The cleaning cupboard in an elementary classroom. The dustpan slots are labelled for the areas students clean: the classroom, the shoe lockers and the stairs.
 ---
 
 Ask people abroad what they know about Japanese schools and one answer comes up again and again: **the students clean the school.** It is true, but it is often described wrongly. Here is how it actually works, and how you can borrow the idea.

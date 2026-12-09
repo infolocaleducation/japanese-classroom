@@ -9,6 +9,9 @@ icon: board
 short: 15 Japanese Classroom Routines
 printable: class-meeting-template
 photo_query: japanese school classroom desks
+photo: img/classroom/class-goal-poster.jpg
+photo_alt: A class goal poster in Japanese
+photo_caption: A class goal poster. Each line begins with one syllable of omoiyari (kindness), and together they name the class the 'Kindness Class'.
 ---
 
 Japanese classrooms run on routines. Many of them are part of **tokkatsu**, the "special activities" area of Japan's national curriculum (see [What Is Tokkatsu?](what-is-tokkatsu.html)). Together they hand a surprising amount of the day's running to the students themselves.

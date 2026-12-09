@@ -87,7 +87,11 @@ def build(pins=True):
         related = "".join(card(q) for q in posts if q is not p)[:99999]
         pb = printable_box(p["printable"]) if p.get("printable") else ""
         ph = photos.get(p["slug"])
-        if ph:
+        if p.get("photo"):
+            fig = (f'<figure class="photo"><img src="{esc(p["photo"])}" alt="{esc(p.get("photo_alt",""))}" loading="lazy">'
+                   f'<figcaption>{esc(p.get("photo_caption",""))} Photo: {AUTHOR["name"]}.</figcaption></figure>')
+            p["body"] = p["body"].replace("</p>", "</p>" + fig, 1)
+        elif ph:
             fig = (f'<figure class="photo"><img src="{esc(ph["url"])}" alt="{esc(ph["alt"])}" loading="lazy" style="background:{esc(ph["color"])}">'
                    f'<figcaption>Photo by <a href="{esc(ph["profile"])}">{esc(ph["name"])}</a> on <a href="{esc(ph["unsplash"])}">Unsplash</a></figcaption></figure>')
             p["body"] = p["body"].replace("</p>", "</p>" + fig, 1)
@@ -116,13 +120,18 @@ def build(pins=True):
     prints = "".join(f'<a class="pcard" href="{k}.html"><span class="sheet-ico" aria-hidden="true"><i></i><i></i><i></i></span><b>{t}</b><p>{d}</p><span class="more">Print it free</span></a>' for k, (t, d) in PRINTABLES.items())
     terms = [("学級会","Class meetings"),("給食","School lunch"),("掃除","Cleaning time"),("日直","Daily leaders"),("班","Small groups"),("係活動","Class jobs"),("振り返り","Reflection"),("運動会","Sports day")]
     strip = "".join(f"<span><b lang=ja>{j}</b>{e}</span>" for j, e in terms)
-    hp = photos.get("what-is-tokkatsu")
-    if hp:
-        hero_fig = (f'<figure class="portrait"><img src="{esc(hp["url"])}" alt="{esc(hp["alt"])}" style="background:{esc(hp["color"])}">'
-                    f'<span class="vert" lang="ja" aria-hidden="true">日本の教室から</span>'
-                    f'<figcaption>Photo by <a href="{esc(hp["profile"])}">{esc(hp["name"])}</a> on <a href="{esc(hp["unsplash"])}">Unsplash</a></figcaption></figure>')
-    else:
-        hero_fig = f'<figure class="portrait"><div class="art">{cover(feat, 1000, 1250)}</div><span class="vert" lang="ja" aria-hidden="true">日本の教室から</span></figure>'
+    hero_fig = ('<figure class="portrait"><img src="img/classroom/classroom-evening.jpg" alt="An empty Japanese elementary school classroom after school, with desks, cubbies and a maths lesson still on the blackboard">'
+                '<span class="vert" lang="ja" aria-hidden="true">日本の教室から</span>'
+                f'<figcaption>A public elementary school classroom in Fukuoka. Photo: {AUTHOR["name"]}</figcaption></figure>')
+    gal = [("classroom-day","Children's self-portraits on the wall, a class library and a cubby for each child's things."),
+           ("class-meeting-flow-poster","A poster showing the week leading up to a class meeting: choosing the topic, sharing roles, preparing notes, then the meeting itself."),
+           ("class-meeting-board","A class meeting written up on the blackboard: the topic, the reason for the proposal and the rules the children agreed."),
+           ("board-kindness-pyramid","Ideas the children listed for being kind to one another, drawn as a pyramid."),
+           ("cleaning-cupboard","The cleaning cupboard: brooms, dustpans and buckets, with slots labelled for the classroom, shoe lockers and stairs."),
+           ("sweet-potato-garden","A second-grade sweet potato patch in the school grounds."),
+           ("tanabata-bamboo","Tanabata in July: wishes and paper decorations hung on bamboo inside the school."),
+           ("class-problems-board","A list the children made of problems in their own class, written up on the board.")]
+    gallery = "".join(f'<figure class="g"><img src="img/classroom/{f}.jpg" alt="{esc(c)}" loading="lazy"><figcaption>{esc(c)}</figcaption></figure>' for f, c in gal)
     home = f"""<section class="hero"><div class="hero-copy"><p class="kicker">For teachers everywhere</p>
 <h1>Lessons from the <i>Japanese</i> classroom</h1>
 <p class="intro">How Japanese schools teach children to run their own class: class meetings, cleaning time, lunch duty. Practical guides with sources, and free printables to try it next week.</p>
@@ -135,7 +144,8 @@ def build(pins=True):
     home += f"""<section class="band printables" id="printables"><div><h2>Free printables</h2><p>Templates you can use in your class tomorrow. No sign-up needed.</p></div><div class="plist">{prints}</div></section>
 <section class="band list">{anchors}<div class="listhead"><h2>All articles</h2><div class="chips" role="group" aria-label="Filter by topic">{chips}</div></div>
 <div class="cards" id="grid">{''.join(card(p) for p in posts)}</div></section>
-<section class="band aboutband"><img src="img/isamu-kita.jpg" alt="" width="880" height="1100"><div><p class="kicker">Who writes this</p><h2>A teacher in a small Japanese city, writing for teachers everywhere</h2><p>{esc(AUTHOR['bio'])}</p><a class="link" href="about.html">About this site →</a></div></section>
+<section class="band gallery"><div class="ghead"><p class="kicker">Inside a real Japanese classroom</p><h2>Photos from the author's own classroom</h2><p>Children's names have been blurred.</p></div><div class="gscroll">{gallery}</div></section>
+<section class="band aboutband"><img src="img/classroom/author-hallway.jpg" alt="Isamu Kita in a school hallway" width="880" height="1100"><div><p class="kicker">Who writes this</p><h2>A teacher in a small Japanese city, writing for teachers everywhere</h2><p>{esc(AUTHOR['bio'])}</p><a class="link" href="about.html">About this site →</a></div></section>
 <script>{{const cs=document.querySelectorAll('.chip'),cards=document.querySelectorAll('#grid .card');
 cs.forEach(c=>c.addEventListener('click',()=>{{cs.forEach(x=>x.classList.toggle('on',x===c));const f=c.dataset.f;
 cards.forEach(k=>k.hidden=!(f==='all'||k.dataset.topic===f))}}))}}</script>"""
