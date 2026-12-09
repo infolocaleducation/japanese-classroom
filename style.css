@@ -120,3 +120,11 @@ a:hover .art svg{transform:scale(1.03)}
 .g{margin:0;scroll-snap-align:start}.g img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}.g figcaption{font-size:14px;color:var(--muted);margin-top:10px;line-height:1.5}
 .aboutband img{object-position:center 20%;filter:none}
 @media(max-width:600px){.gscroll{grid-auto-columns:80%}}
+.about-hero{max-width:1440px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.about-hero h1{font-size:clamp(44px,5.6vw,84px);margin:0 0 24px}
+.about-photo{margin:0}.about-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.about-body{border-top:1px solid var(--line)}
+.about-grid{max-width:1440px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}
+.about-grid h2{font-size:clamp(28px,2.6vw,36px);margin:0 0 14px}.about-grid p{color:var(--muted)}
+.about-grid .author{flex-direction:column;align-items:flex-start;border:0;padding:0;margin:0}
+@media(max-width:900px){.about-hero,.about-grid{grid-template-columns:1fr}}

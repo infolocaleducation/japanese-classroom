@@ -151,11 +151,18 @@ cs.forEach(c=>c.addEventListener('click',()=>{{cs.forEach(x=>x.classList.toggle(
 cards.forEach(k=>k.hidden=!(f==='all'||k.dataset.topic===f))}}))}}</script>"""
     (DIST / "index.html").write_text(page(f"{SITE}: Japanese classroom routines for teachers", TAGLINE, home, f"{BASE}/"), encoding="utf-8")
 
-    about = f"""<main class="article"><div class="head band"><h1>About this site</h1></div><div class="band body"><div class="prose">
-{author_box()}
-<p>{SITE} explains everyday practices from Japanese schools for teachers and school leaders in other countries.</p>
-<p>Japanese education is often described abroad through a few viral clips. Here you will find what each practice actually involves, what it is designed to teach, what the research and official sources say, and how to adapt it to a classroom outside Japan.</p>
-<p>Articles draw on Japan's national curriculum (the Course of Study), publications from the Ministry of Education (MEXT) and JICA, and academic research. Every article lists its sources.</p></div></div></main>"""
+    about = f"""<main class="about">
+<section class="about-hero band"><div class="about-copy"><p class="kicker">About this site</p>
+<h1>A teacher in a small Japanese city, writing for teachers everywhere</h1>
+<p class="lede">{SITE} explains everyday practices from Japanese schools — class meetings, cleaning time, school lunch — for teachers and school leaders in other countries, and shows how to adapt them to your own classroom.</p></div>
+<figure class="about-photo"><img src="img/classroom/author-hallway.jpg" alt="{AUTHOR['name']} in a Japanese elementary school hallway" width="1599" height="1065"></figure></section>
+<section class="band about-body"><div class="about-grid">
+<div><h2>Why this site exists</h2><p>Japanese education is often seen abroad through a few viral clips: children serving lunch, children cleaning their school. Those moments are real, but they are only the visible part of a system built to help children run their own classroom.</p>
+<p>Here you will find what each practice actually involves, what it is designed to teach, what the official guidance and research say, and how to try it in a school outside Japan.</p></div>
+<div><h2>How articles are made</h2><p>Every article follows the same four steps: what teachers outside Japan want to know, what Japan's Ministry of Education (MEXT), JICA and researchers say, how schools actually run the practice, and how to adapt it.</p>
+<p>Every article lists its sources. Photos from the author's own classroom have children's names blurred. If you spot an error, tell us and we will fix it.</p></div>
+<div><h2>Who writes it</h2>{author_box()}</div>
+</div></section></main>"""
     (DIST / "about.html").write_text(page(f"About | {SITE}", TAGLINE, about, f"{BASE}/about.html"), encoding="utf-8")
 
     urls = [f"{BASE}/", f"{BASE}/about.html"] + [f"{BASE}/{k}.html" for k in PRINTABLES] + [f"{BASE}/{p['slug']}.html" for p in posts]
