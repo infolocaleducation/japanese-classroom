@@ -68,6 +68,8 @@ def page(title, desc, body, canonical, extra_head="", image=""):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Shippori+Mincho+B1:wght@600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="{SITE}" href="feed.xml">
 {extra_head}</head><body>
 <header class="top"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">教</span><span>The Japanese <i>Classroom</i></span></a>
@@ -94,6 +96,8 @@ def build(pins=True):
     if DIST.exists(): shutil.rmtree(DIST)
     (DIST / "pins").mkdir(parents=True)
     shutil.copy(ROOT / "style.css", DIST / "style.css"); shutil.copytree(ROOT / "img", DIST / "img")
+    for f in ["favicon.ico", "favicon-32.png", "icon-192.png", "apple-touch-icon.png"]:
+        shutil.copy(ROOT / f, DIST / f)
     photos = json.loads((ROOT / "photos.json").read_text()) if (ROOT / "photos.json").exists() else {}
     posts = sorted((parse(p) for p in CONTENT.glob("*.md")), key=lambda p: (p["date"], p["title"]), reverse=True)
 
