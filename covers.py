@@ -11,6 +11,8 @@ PALETTE = {  # tag -> (field, ink, kanji tint)
     "School lunch": ("#e9e3d3", "#1b1b1b", "#d9d1bb"),
     "Daily routines": ("#a9c6d3", "#1b1b1b", "#93b5c4"),
 }
+EXTRA = [("#3d4a3a", "#f7f5f0", "#4b5a47"), ("#5a2e3a", "#f7f5f0", "#6b3a48"), ("#d9cbb0", "#1b1b1b", "#c9b996"),
+         ("#2f4858", "#f7f5f0", "#3c5a6d"), ("#b9c4b0", "#1b1b1b", "#a5b39b"), ("#433c5a", "#f7f5f0", "#524a6d")]
 SEAL = "#d6402b"
 SERIF = "Shippori Mincho B1, Noto Serif CJK JP, serif"
 DISPLAY = "Instrument Serif, Noto Serif CJK JP, serif"
@@ -24,7 +26,7 @@ def _wrap(text, limit):
 
 def cover(m, w=1200, h=630):
     tall = h > w
-    field, ink, tint = PALETTE.get(m.get("tag"), PALETTE["Routines"])
+    field, ink, tint = PALETTE.get(m.get("tag")) or EXTRA[sum(map(ord, m.get("tag", ""))) % len(EXTRA)]
     kanji, tag = escape(m.get("kanji", "教")), escape(m.get("tag", ""))
     pad = w * 0.06
     # big kanji bleeding off the right / bottom edge
