@@ -2,7 +2,7 @@
 
 Photos from Isamu Kita's own classroom at a public elementary school in Fukuoka. Children's names are blurred; no photo shows a child's face.
 Use one when it genuinely fits the article: set `photo:`, `photo_alt:` and a factual `photo_caption:` that only describes what the description below says is visible. Never invent what happened in the photo. If none fits, use `photo_query:` for Unsplash instead.
-Already used as an article's main photo: class-meeting-board (Tokkatsu), cleaning-cupboard (cleaning), class-goal-poster (routines), teaching-math-lesson (bansho). Prefer unused ones.
+Already used as an article's main photo: class-meeting-board (Tokkatsu), cleaning-cupboard (cleaning), class-goal-poster (routines), teaching-math-lesson (bansho). Used inline: class-meeting-flow-poster (Tokkatsu), thank-the-cooks-plan (kyūshoku). Prefer unused ones.
 
 | File | What is visible | Good for |
 |---|---|---|
@@ -18,4 +18,21 @@ Already used as an article's main photo: class-meeting-board (Tokkatsu), cleanin
 | cleaning-cupboard.jpg | Cleaning cupboard with brooms, dustpans, buckets; slots labelled classroom, shoe lockers, stairs | cleaning time (sōji) |
 | sweet-potato-garden.jpg | Second-grade sweet potato patch with a sign asking people not to step in | life environment studies, shokuiku, gardening |
 | tanabata-bamboo.jpg | Bamboo inside the school with wishes and paper decorations for Tanabata; a food education notice behind | seasonal events, school culture |
+| thank-the-cooks-plan.jpg | 6th-grade class meeting poster planning a lunchtime event to thank the school cook: programme, fixed facts (date, lunch time), purpose (to say thank you; to become 6th graders younger pupils rely on), seating options (circle, U-shape, around the cook), pie chart of what classmates want to do (letters 47%, telephone game 11%, song 11% …). Cook's name blurred | class meetings, kyūshoku, gratitude to staff |
+| honki-tree-board.jpg | 2nd-grade "honki tree" (tree of real effort): with 1.5 months left in the year, children stick notes on a paper tree about what they will give their all to; board says "show us your real effort!" | goal setting, end of year, class culture |
+| thank-you-board.jpg | End-of-year blackboard filled with children's thank-you messages to the teacher (blurred); the teacher's own message to the class is readable in a speech bubble | end of school year, teacher–class relationship |
+| class-masks-photo.jpg | 2nd-grade class photo where every child (and the teacher) holds up a papier-mâché mask they made; board reads "2nd grade, Kita class" | art, end of year, class identity (no faces visible) |
+| graduation-hall.jpg | Gym set up for an elementary graduation ceremony: banner "118th graduation ceremony", Japanese flag, red carpet, rows of chairs, potted flowers | graduation, school ceremonies |
+| math-board-student.jpg | 2nd-grade child (from behind) using a pointer at the board to explain 12×4 with arrays of circles; board shows めあて (lesson goal) "think about how to calculate 12×4" | problem-solving lessons, student explanation, bansho |
+| fraction-lesson-screen.jpg | Large classroom screen: 6th-grade "fraction × fraction" problem (4/5 × 1/3) shown with an area model and number line | maths, problem-solving lessons, ICT |
+| student-work-screen.jpg | Large screen comparing several students' tablet work side by side (common factors of 18 and 12, area grid) in a maths lesson; names blurred | ICT, GIGA School, comparing solutions |
+| tablet-outdoors.jpg | Child holding a school tablet up in front of their face outdoors (taking photos for a lesson) | GIGA School, one device per student, ICT |
+| school-library-wall.jpg | School library wall: Nippon Decimal Classification chart (0–9), children's reading slogans written in brush, library newsletter board | school libraries, reading education |
+| committee-poster.jpg | Poster by the student health and lunch committee asking everyone to use toilet paper properly (use rose from 100 to 200 rolls a month), with photos of bad examples; member names blurred | student committees, student voice, tokkatsu |
+| words-we-want-poster.jpg | Class poster: "words we want to hear in our class" (thank you, are you OK, let's play together, nice…) vs "words we don't want to hear" (insults); centre: "let's be aware of our words" | SEL, class agreements, anti-bullying |
+| challenge-graph-poster.jpg | Classroom poster graph: possibility vs life; "people who do nothing", "people who do things properly", and the steep curve of "people who try many things, fail many times and learn a lot" | growth mindset, class culture |
+| home-ec-spinach-board.jpg | Home economics board: recipe for boiled spinach (ohitashi): ingredients, five steps, tips (tidy up tools while cooking; check dishes and table wiping) | home economics, cooking lessons, shokuiku |
+| green-tea-board.jpg | Board titled "Tea is good for you!" with cards listing claimed benefits (relaxation, waking you up, etc.) | shokuiku, local food culture (do not repeat health claims as fact) |
+| rice-planting.jpg | Children (from behind/side, red and white caps) planting rice seedlings by hand in a flooded paddy; adults on the bank blurred | rice planting, hands-on learning, community, shokuiku |
+| print-art.jpg | Child's artwork: printmaking (stamped shapes) combined with oil pastel drawing of stars and characters | art education |
 | author-hallway.jpg / author-desk.jpg | Portraits of Isamu Kita in a school | author/about only |

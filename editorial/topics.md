@@ -14,6 +14,12 @@ Pick the first unchecked topic in Backlog each run (skip any already published).
 - [ ] Club activities (bukatsu) and the current reform to community clubs
 - [ ] The homeroom teacher system and class continuity
 - [ ] The contact notebook (renrakuchō) and school–parent communication
+- [ ] Student committees (iinkai katsudō): how children run parts of the school (photo: committee-poster)
+- [ ] GIGA School: one tablet per student and how lessons changed (photos: tablet-outdoors, student-work-screen)
+- [ ] School libraries and reading education: the Nippon Decimal Classification and reading time (photo: school-library-wall)
+- [ ] Home economics: why Japanese 5th and 6th graders learn to cook and sew (photo: home-ec-spinach-board)
+- [ ] Rice planting and hands-on farming in Japanese schools (photo: rice-planting)
+- [ ] Graduation and end-of-year rituals in Japanese elementary schools (photos: graduation-hall, thank-you-board)
 - [ ] Music education: recorders, melodicas and whole-class singing
 - [ ] Student council (jidōkai / seitokai): how children govern their school
 - [ ] School trips (shūgaku ryokō) planned by students

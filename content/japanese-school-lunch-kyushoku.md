@@ -29,6 +29,9 @@ In Japan, lunch is not a break from school. It is part of school. Students serve
 
 A typical meal follows the Japanese pattern of a staple (often rice), a main dish, side dishes, soup and milk. Many regions also serve local specialities, so lunch becomes a way of learning about where you live.
 
+![A class meeting poster planning a lunchtime event to thank the school cook](img/classroom/thank-the-cooks-plan.jpg)
+*A sixth-grade class planned a lunchtime event to thank their school cook in a class meeting: purpose, seating options and a vote on what to do. From Isamu Kita's school; the cook's name is blurred.*
+
 ## What it teaches beyond nutrition
 
 - **Responsibility.** Serving 30 classmates in a limited time is a real job with real consequences.

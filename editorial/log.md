@@ -6,3 +6,4 @@ Each automated role adds one line per run, newest at the bottom:
 - 2026-12-09 [setup] Site launched: 4 articles, class meeting template, Kit sign-up, Search Console verified
 - 2026-12-10 [editor] Published japanese-lesson-study, japanese-bansho-board-writing, japanese-school-nurse-yogo-teacher
 - 2026-12-10 [setup] Roles set up: editor, SEO, PR, monetization, status report
+- 2026-12-10 [editor] Added 17 own photos to the library (names blurred, no faces); thank-the-cooks poster added to kyushoku; 6 new backlog topics
