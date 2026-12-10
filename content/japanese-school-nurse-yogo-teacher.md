@@ -6,7 +6,7 @@ tag: Health
 minutes: 8
 kanji: 保健
 short: The Yōgo Teacher
-photo_query: school nurse office first aid
+photo_query: first aid kit
 ---
 
 In many countries, a school nurse is a health professional who visits schools, or works in one as part of the health service. Japan took a different path. Its schools have a **yōgo teacher** (養護教諭, *yōgo kyōyu*): a member of the teaching staff whose whole job is children's health.
