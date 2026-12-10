@@ -136,3 +136,4 @@ a:hover .art svg{transform:scale(1.03)}
 .prose .signup{grid-template-columns:1fr;margin:40px 0}.prose .signup h2{font-size:30px;margin-top:0}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media(max-width:900px){.signup{grid-template-columns:1fr}}
+.prose a.btn,.getit a.btn{background:var(--seal);color:#fff;text-decoration:none}.prose a.btn:hover,.getit a.btn:hover{background:#b8321f;color:#fff}
