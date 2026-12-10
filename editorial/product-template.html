@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>PRODUCT TITLE</title>
+<style>
+@font-face{font-family:"Instrument Serif";src:url(node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-normal.woff2)}
+@font-face{font-family:"Instrument Serif";font-style:italic;src:url(node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2)}
+@font-face{font-family:Inter;font-weight:400;src:url(node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2)}
+:root{--w:8.5in;--h:11in;--ink:#141414;--muted:#555;--line:#d9d5cd;--panel:#f4f2ee;--seal:#d6402b;--ai:#22305a}
+@page{size:var(--w) var(--h);margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff;color:var(--ink);font:11.5pt/1.5 Inter,"Noto Sans CJK JP",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:var(--w);height:var(--h);padding:0.65in 0.7in 0.8in;position:relative;overflow:hidden;break-after:page}
+.page:last-child{break-after:auto}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:44pt}h2{font-size:30pt;margin-bottom:12pt}h3{font-size:17pt;margin:14pt 0 4pt}
+p{margin:0 0 8pt}ul,ol{margin:0 0 8pt;padding-left:16pt}li{margin:2pt 0}
+.jp{font-family:"Noto Serif CJK JP","Noto Sans CJK JP",serif;font-weight:700}
+.kicker{font:600 9pt Inter,sans-serif;color:var(--seal);letter-spacing:.02em;margin-bottom:8pt;text-transform:none}
+.muted{color:var(--muted)}
+.foot{position:absolute;left:0.7in;right:0.7in;bottom:0.38in;display:flex;justify-content:space-between;font-size:8pt;color:#888;border-top:1px solid var(--line);padding-top:5pt}
+.seal{display:inline-grid;place-items:center;width:26pt;height:26pt;background:var(--seal);color:#fff;border-radius:2pt;font-size:13pt;vertical-align:middle}
+.box{background:var(--panel);border-left:3pt solid var(--seal);padding:10pt 12pt;margin:10pt 0}
+.box b{font-weight:600}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16pt}
+.cols3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12pt}
+table{width:100%;border-collapse:collapse;font-size:10.5pt}
+th,td{text-align:left;vertical-align:top;padding:6pt 8pt 6pt 0;border-bottom:1px solid var(--line)}
+th{border-bottom:1.5pt solid var(--ink);font-weight:600}
+.step{display:grid;grid-template-columns:34pt 1fr;gap:10pt;padding:8pt 0;border-bottom:1px solid var(--line)}
+.step .n{font:400 26pt/1 "Instrument Serif",serif;color:var(--seal)}
+.step b{font-weight:600}
+.say{font-style:italic;color:#333}
+/* printables */
+.pr h2{font-size:26pt}
+.lines{border-bottom:1px solid #999;height:24pt}
+.field{display:grid;grid-template-columns:auto 1fr;gap:8pt;align-items:end;margin:6pt 0}
+.field span{font-weight:600;font-size:10pt}.field i{border-bottom:1px solid #999;height:20pt}
+.frame{border:1.2pt solid var(--ink);border-radius:3pt;padding:10pt 12pt}
+.cut{border:1.2pt dashed #999;border-radius:3pt;padding:12pt}
+.tick{display:inline-block;width:11pt;height:11pt;border:1.2pt solid var(--ink);border-radius:2pt;margin-right:6pt;vertical-align:-1pt}
+.card{border:1.4pt solid var(--ink);border-radius:6pt;padding:14pt;display:flex;flex-direction:column;justify-content:space-between}
+.card .role{font:400 30pt/1 "Instrument Serif",serif}
+.strip{border:2pt solid var(--ink);border-radius:4pt;display:flex;align-items:center;gap:14pt;padding:0 18pt;height:1.35in;margin-bottom:12pt}
+.strip .t{font:400 44pt/1 "Instrument Serif",serif}
+.strip .jp{font-size:18pt;color:var(--seal)}
+</style></head><body>
+<!-- Product template for The Japanese Classroom paid kits.
+     Fonts: run `npm i @fontsource/instrument-serif @fontsource/inter` in the folder where this file is rendered.
+     Render: Playwright page.pdf(format="Letter" or "A4", print_background=True, prefer_css_page_size=True),
+     after add_style_tag(":root{--w:8.5in;--h:11in}") for Letter or ":root{--w:210mm;--h:297mm}" for A4.
+     Reference product (not in this repo): The Class Meeting Kit, 23 pages = cover, contents/terms, ~9 guide pages, 12 printables. -->
+
+<section class="page" style="background:#141414;color:#f7f5f0;padding:0.8in">
+  <div style="display:flex;align-items:center;gap:10pt"><span class="seal jp">学</span><span style="font:400 15pt 'Instrument Serif',serif">The Japanese <i>Classroom</i></span></div>
+  <div style="position:absolute;right:-0.2in;top:1.3in;font:800 330pt/1 'Noto Serif CJK JP',serif;color:#262626" class="jp">KANJI</div>
+  <div style="position:absolute;left:0.8in;right:0.8in;bottom:1.6in">
+    <p class="kicker" style="color:#ff7a63">Teacher guide + N printables · Grades X–Y</p>
+    <h1 style="font-size:66pt;line-height:.95">Product<br>Title</h1>
+    <p style="font-size:15pt;margin-top:16pt;max-width:5in;color:#d8d4cc">One-sentence promise.</p>
+  </div>
+  <div style="position:absolute;left:0.8in;bottom:0.6in;font-size:9pt;color:#aaa">By Isamu Kita · Local Education, Tagawa, Japan</div>
+</section>
+
+<section class="page">
+  <p class="kicker">Teacher guide</p><h2>Guide page title</h2>
+  <p>Body text.</p>
+  <div class="step"><div class="n">1</div><div><b>Step.</b> Explanation.</div></div>
+  <div class="box"><b>Tip.</b> Text.</div>
+  <div class="foot"><span>PRODUCT TITLE</span><span>3</span></div>
+</section>
+
+<section class="page pr">
+  <p class="kicker">P1 · How to use this printable</p><h2>Printable title</h2>
+  <div class="field"><span>Name</span><i></i></div>
+  <div class="frame" style="height:1in"></div>
+  <div class="lines"></div><div class="lines"></div>
+  <div class="foot"><span>PRODUCT TITLE · for use in your own classroom</span><span>12</span></div>
+</section>
+</body></html>

@@ -23,7 +23,8 @@ jobs:
         run: |
           git config user.name "site-bot"; git config user.email "site-bot@users.noreply.github.com"
           git add photos.json && git commit -m "Update photo choices [skip ci]" && git push || echo "no photo changes"
-      - run: python build.py --base "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
+      - env: { CONTACT_EMAIL: "${{ vars.CONTACT_EMAIL }}" }
+        run: python build.py --base "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
       - uses: actions/upload-pages-artifact@v3
         with: { path: dist }
   deploy:

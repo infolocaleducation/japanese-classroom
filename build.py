@@ -6,7 +6,7 @@ printables/*.html printable pages (body fragments)
 -> dist/: pages, cover art (inline SVG), Pinterest pins (dist/pins/*.png), sitemap.xml, robots.txt, feed.xml
 Usage: python3 build.py [--base https://example.com] [--no-pins]
 """
-import html, json, re, sys, shutil, subprocess
+import html, json, os, re, sys, shutil, subprocess
 from pathlib import Path
 import markdown
 from covers import cover
@@ -37,7 +37,14 @@ def signup(context="home"):
             '<p>One short email a month: a new guide to a Japanese classroom practice and a printable you can use straight away. Unsubscribe any time.</p></div>'
             f'<div>{form}<p class="su-fine">We only use your email to send these letters. See our <a href="privacy.html">privacy policy</a>.</p></div></aside>')
 
-PRINTABLES = {"class-meeting-template": ("Class Meeting Template", "A one-page plan for a student-chaired class meeting, plus a record sheet.")}
+# Contact address comes from the CONTACT_EMAIL environment variable (a GitHub Actions variable), not from this file.
+_CONTACT = os.environ.get("CONTACT_EMAIL", "").strip()
+CONTACT_LINE = f"email us at {html.escape(_CONTACT)}" if _CONTACT else "reply to any of our emails and we will delete it"
+CONTACT_SHORT = html.escape(_CONTACT) if _CONTACT else "To reach us, reply to any of our emails."
+
+# Printables registry: printables/index.json maps a page key to {"title", "description"}; each key has printables/<key>.html
+_PR = json.loads((ROOT / "printables" / "index.json").read_text(encoding="utf-8")) if (ROOT / "printables" / "index.json").exists() else {}
+PRINTABLES = {k: (v["title"], v["description"]) for k, v in _PR.items()}
 
 def esc(s): return html.escape(str(s), quote=True)
 
@@ -196,9 +203,9 @@ cards.forEach(k=>k.hidden=!(f==='all'||k.dataset.topic===f))}}))}}</script>"""
 <h2>What we collect</h2><p>If you sign up for our emails, we collect your email address. We do not ask for any other personal information. The site itself does not use advertising cookies.</p>
 <h2>How we use it</h2><p>We use your email address only to send you our newsletter and the free printables you asked for. We never sell or share it with anyone else.</p>
 <h2>Where it is stored</h2><p>Email addresses are stored by our email service, Kit (kit.com), which sends the emails on our behalf.</p>
-<h2>Unsubscribing and deleting your data</h2><p>Every email has an unsubscribe link. To have your address deleted completely, email us at info.localeducation@gmail.com.</p>
+<h2>Unsubscribing and deleting your data</h2><p>Every email has an unsubscribe link. To have your address deleted completely, {CONTACT_LINE}.</p>
 <h2>Photos</h2><p>Photos from the author's classroom are published with children's names blurred and without children's faces.</p>
-<h2>Contact</h2><p>Local Education, 558-3-A202 Ita, Tagawa, Fukuoka 825-0002, Japan. info.localeducation@gmail.com</p></div></div></main>"""
+<h2>Contact</h2><p>Local Education, 558-3-A202 Ita, Tagawa, Fukuoka 825-0002, Japan. {CONTACT_SHORT}</p></div></div></main>"""
     (DIST / "privacy.html").write_text(page(f"Privacy policy | {SITE}", "How The Japanese Classroom handles your data.", privacy, f"{BASE}/privacy.html"), encoding="utf-8")
 
     urls = [f"{BASE}/", f"{BASE}/about.html", f"{BASE}/privacy.html"] + [f"{BASE}/{k}.html" for k in PRINTABLES] + [f"{BASE}/{p['slug']}.html" for p in posts]
@@ -207,6 +214,13 @@ cards.forEach(k=>k.hidden=!(f==='all'||k.dataset.topic===f))}}))}}</script>"""
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
     items = "".join(f"<item><title>{esc(p['title'])}</title><link>{BASE}/{p['slug']}.html</link><description>{esc(p['description'])}</description></item>" for p in posts)
     (DIST / "feed.xml").write_text(f'<?xml version="1.0"?><rss version="2.0"><channel><title>{SITE}</title><link>{BASE}/</link><description>{TAGLINE}</description>{items}</channel></rss>')
+    # llms.txt: a plain guide to the site for AI assistants, regenerated on every build
+    lines = [f"# {SITE}", "", f"> Practical guides to everyday Japanese school practices for teachers outside Japan, written by {AUTHOR['name']}, "
+             "who has taught in Japanese public elementary and high schools. Every article lists its sources and ends with steps for adapting the practice.", "",
+             "## Articles"] + [f"- [{p['title']}]({BASE}/{p['slug']}.html): {p['description']}" for p in posts] + \
+            ["", "## Free printables"] + [f"- [{t}]({BASE}/{k}.html): {d}" for k, (t, d) in PRINTABLES.items()] + \
+            ["", "## Optional", f"- [About]({BASE}/about.html)", f"- [RSS feed]({BASE}/feed.xml)", ""]
+    (DIST / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
     print(f"Built {len(posts)} articles, {len(PRINTABLES)} printables -> {DIST}")
 
 if __name__ == "__main__":
