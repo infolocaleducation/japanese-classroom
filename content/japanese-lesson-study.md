@@ -67,6 +67,9 @@ Many schools use sticky notes so the discussion starts from evidence: observers 
 
 **6. Sharing.** Schools publish reports and hold open research days where visitors observe lessons, so what one school learns spreads to others.
 
+![A classroom screen comparing several students' tablet work side by side](img/classroom/student-work-screen.jpg)
+*In a maths lesson, students' work from their tablets is shown side by side on the big screen so the class can compare approaches. Names are blurred.*
+
 ## How to bring it into your school
 
 You do not need a national system to start. You do need to keep the research parts.

@@ -41,6 +41,9 @@ The best-known example is Egypt. Through a partnership with the Japan Internatio
 
 The interest makes sense. Schools everywhere are trying to build social-emotional learning (SEL), student voice and belonging. Tokkatsu is one of the few systems that has done this at national scale, every day, for decades.
 
+![A class meeting with desks arranged in a U-shape](img/classroom/class-meeting-u-shape.jpg)
+*A class meeting in Isamu Kita's classroom: desks in a U-shape so everyone can see each other, with student chairs at the front. Faces are blurred.*
+
 ## How tokkatsu differs from a typical SEL programme
 
 Many SEL programmes are lessons *about* skills: a worksheet on empathy, a role-play on conflict. Tokkatsu works differently:

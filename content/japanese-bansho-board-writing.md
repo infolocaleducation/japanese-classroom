@@ -57,6 +57,9 @@ Prefectural guidance also gives practical rules. Kagawa Prefecture's handbook in
 - Keep notices and papers that are not about the lesson off the board.
 - After the lesson, check: can it be read from the back row? Is the main point at the centre of the board? Did I write students' contributions briefly?
 
+![A child explaining a multiplication array at the blackboard](img/classroom/math-board-student.jpg)
+*A second grader uses a pointer to explain how to calculate 12×4 with the circles on the board. The lesson goal (めあて) is written in the middle.*
+
 ## How to bring it into your classroom
 
 You do not need a chalkboard. A whiteboard, an interactive board or a large sheet of paper works.

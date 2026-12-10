@@ -54,6 +54,9 @@ You do not need to adopt all fifteen. Pick one, run it every day for a month, th
 **10. Student council (*jidōkai* / *seitokai*).** Elected students plan school-wide activities, and representatives from each class bring ideas back and forth.
 *Try it:* Even without a council, let two student representatives meet with another class each month.
 
+![Children sitting on chairs in a circle with one child speaking in the middle](img/classroom/class-circle-talk.jpg)
+*Second graders sitting in a circle so that every voice can be heard. Faces are blurred.*
+
 ## Lunch and cleaning
 
 **11. Lunch duty (*kyūshoku tōban*).** A rotating team serves lunch to the whole class, then everyone eats together, teacher included. Read more in [Kyūshoku: How Japanese School Lunch Became a Daily Lesson](japanese-school-lunch-kyushoku.html).
