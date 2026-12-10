@@ -1,6 +1,6 @@
 # Own photo library (img/classroom/)
 
-Photos from Isamu Kita's own classroom at a public elementary school in Fukuoka. Children's names are blurred; no photo shows a child's face.
+Photos from Isamu Kita's own classroom at a public elementary school in Fukuoka. Children's names are blurred. Every face (children and adults) is blurred in photos where people face the camera; never use an original unblurred file.
 Use one when it genuinely fits the article: set `photo:`, `photo_alt:` and a factual `photo_caption:` that only describes what the description below says is visible. Never invent what happened in the photo. If none fits, use `photo_query:` for Unsplash instead.
 Already used as an article's main photo: class-meeting-board (Tokkatsu), cleaning-cupboard (cleaning), class-goal-poster (routines), teaching-math-lesson (bansho). Used inline: class-meeting-flow-poster (Tokkatsu), thank-the-cooks-plan (kyūshoku). Prefer unused ones.
 
@@ -35,4 +35,22 @@ Already used as an article's main photo: class-meeting-board (Tokkatsu), cleanin
 | green-tea-board.jpg | Board titled "Tea is good for you!" with cards listing claimed benefits (relaxation, waking you up, etc.) | shokuiku, local food culture (do not repeat health claims as fact) |
 | rice-planting.jpg | Children (from behind/side, red and white caps) planting rice seedlings by hand in a flooded paddy; adults on the bank blurred | rice planting, hands-on learning, community, shokuiku |
 | print-art.jpg | Child's artwork: printmaking (stamped shapes) combined with oil pastel drawing of stars and characters | art education |
+| class-meeting-u-shape.jpg | Class meeting in progress: desks in a U-shape, child chairs at the front desk, board with meeting cards; faces blurred | class meetings, tokkatsu, student-led meetings |
+| class-circle-talk.jpg | 2nd graders sitting on chairs in a circle while one child stands in the middle speaking; faces blurred | circle time, class meetings, SEL |
+| pe-circle-talk.jpg | Children in PE uniforms and caps sitting in a circle on the gym floor talking; faces blurred | PE, reflection, cooperative learning |
+| hula-hoop-pass.jpg | Children in PE uniforms holding hands in a circle passing a hula hoop along without letting go; faces blurred | PE, team-building games, class building |
+| earthquake-drill.jpg | Earthquake drill: children crouched under their desks holding the desk legs; faces and desk name labels blurred | disaster drills, bōsai education |
+| math-group-work.jpg | Four children working together on a multiplication picture page with counters; faces blurred | maths, group work, problem-solving lessons |
+| textbook-walkabout.jpg | Children walking around the classroom with maths textbooks, sharing with classmates; faces blurred | maths, peer explanation, active learning |
+| group-sorting-notes.jpg | Group of children on the floor sorting coloured sticky notes on a large sheet; faces blurred | group work, inquiry, KJ-method style sorting |
+| group-writing.jpg | Children crowded around desks writing on worksheets together; faces blurred | group work, writing |
+| adults-helping-worksheets.jpg | Classroom with children doing worksheets at desks while several adults lean in to help; faces and desk name labels blurred | classroom with visitors/volunteers (do not say who the adults are) |
+| english-lesson.jpg | English lesson with two foreign teachers at the front and a picture book on the screen; children copying animal movements; faces blurred | English education, ALTs, active learning |
+| stream-table-science.jpg | 5th-grade science: children crowded around a sand stream table watching how running water carves the land; faces blurred | science, hands-on experiments |
+| cooking-class.jpg | Home economics cooking lesson: children in bandanas and aprons cutting boiled spinach and washing up; faces blurred | home economics, cooking (pairs with home-ec-spinach-board) |
+| calligraphy-class.jpg | Calligraphy (shosha) lesson: children writing large kanji with brushes and ink; faces and name labels blurred | calligraphy, Japanese language arts |
+| rice-planting-2.jpg | Children in red caps planting rice in a row while local adults watch from the bank; faces blurred | rice planting, community, hands-on learning |
+| field-trip-station.jpg | Class at a railway station on a town exploration trip, waving; faces blurred | field trips, community studies, life environment studies |
+| fallen-leaves-bag.jpg | Child outdoors holding up a bag of collected fallen leaves; face blurred | life environment studies, seasons, nature play |
+| cardboard-classroom.jpg | Classroom turned into a cardboard maze/attraction made from boxes and chairs for a class event; faces blurred | class events, student-made projects |
 | author-hallway.jpg / author-desk.jpg | Portraits of Isamu Kita in a school | author/about only |
