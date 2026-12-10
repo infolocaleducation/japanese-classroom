@@ -1,4 +1,5 @@
 {
   "kit_form_id": "10308439",
-  "_note": "Kit (kit.com) form ID for the email sign-up. Leave empty until the form exists; the sign-up box then shows 'opens soon'."
+  "_note": "Kit (kit.com) form ID for the email sign-up. Leave empty until the form exists; the sign-up box then shows 'opens soon'.",
+  "cf_beacon_token": "4a07bd31f3204cf5a13477191b30916d"
 }

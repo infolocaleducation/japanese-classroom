@@ -38,6 +38,8 @@ def signup(context="home"):
             f'<div>{form}<p class="su-fine">We only use your email to send these letters. See our <a href="privacy.html">privacy policy</a>.</p></div></aside>')
 
 # Contact address comes from the CONTACT_EMAIL environment variable (a GitHub Actions variable), not from this file.
+_CFT = CONF.get("cf_beacon_token", "").strip()
+ANALYTICS = (f"<script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" data-cf-beacon='{{\"token\": \"{_CFT}\"}}'></script>") if _CFT else ""
 _CONTACT = os.environ.get("CONTACT_EMAIL", "").strip()
 CONTACT_LINE = f"email us at {html.escape(_CONTACT)}" if _CONTACT else "reply to any of our emails and we will delete it"
 CONTACT_SHORT = html.escape(_CONTACT) if _CONTACT else "To reach us, reply to any of our emails."
@@ -78,7 +80,7 @@ def page(title, desc, body, canonical, extra_head="", image=""):
 <link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="{SITE}" href="feed.xml">
-{extra_head}</head><body>
+{extra_head}{ANALYTICS}</head><body>
 <header class="top"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">教</span><span>The Japanese <i>Classroom</i></span></a>
 <nav class="scroll">{nav}<a class="free" href="index.html#printables">Free printables</a><a href="about.html">About</a></nav></header>
 {body}
@@ -200,7 +202,7 @@ cards.forEach(k=>k.hidden=!(f==='all'||k.dataset.topic===f))}}))}}</script>"""
 
     privacy = f"""<main class="article"><div class="head band"><h1>Privacy policy</h1><p class="meta">Last updated: 10 December 2026</p></div><div class="band"><div class="prose" style="max-width:720px;margin:0 auto">
 <p>{SITE} is run by Local Education, a general incorporated association based in Tagawa, Fukuoka, Japan.</p>
-<h2>What we collect</h2><p>If you sign up for our emails, we collect your email address. We do not ask for any other personal information. The site itself does not use advertising cookies.</p>
+<h2>What we collect</h2><p>If you sign up for our emails, we collect your email address. We do not ask for any other personal information. The site itself does not use advertising cookies. We count page views with Cloudflare Web Analytics, which does not use cookies or track individual visitors.</p>
 <h2>How we use it</h2><p>We use your email address only to send you our newsletter and the free printables you asked for. We never sell or share it with anyone else.</p>
 <h2>Where it is stored</h2><p>Email addresses are stored by our email service, Kit (kit.com), which sends the emails on our behalf.</p>
 <h2>Unsubscribing and deleting your data</h2><p>Every email has an unsubscribe link. To have your address deleted completely, {CONTACT_LINE}.</p>

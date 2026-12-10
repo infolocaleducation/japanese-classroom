@@ -32,5 +32,5 @@ None of them publishes anything outside the site, posts on social media, emails 
 2. Site health: GitHub Actions results, build or photo errors
 3. What each role did (from log.md)
 4. Needs Isamu: reviews, drafts to post, decisions
-5. Numbers Isamu should glance at himself (Search Console, Kit subscribers), since the roles cannot read them yet
+5. Numbers Isamu should glance at himself (Cloudflare Web Analytics page views: dash.cloudflare.com → Web Analytics; Search Console; Kit subscribers), since the roles cannot read them yet
 6. Next week's plan (next topics from topics.md)
