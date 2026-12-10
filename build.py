@@ -98,6 +98,8 @@ def build(pins=True):
     shutil.copy(ROOT / "style.css", DIST / "style.css"); shutil.copytree(ROOT / "img", DIST / "img")
     for f in ["favicon.ico", "favicon-32.png", "icon-192.png", "apple-touch-icon.png"]:
         shutil.copy(ROOT / f, DIST / f)
+    for f in list(ROOT.glob("google*.html")) + list(ROOT.glob("llms.txt")):  # search engine verification, AI guide
+        shutil.copy(f, DIST / f.name)
     photos = json.loads((ROOT / "photos.json").read_text()) if (ROOT / "photos.json").exists() else {}
     posts = sorted((parse(p) for p in CONTENT.glob("*.md")), key=lambda p: (p["date"], p["title"]), reverse=True)
 

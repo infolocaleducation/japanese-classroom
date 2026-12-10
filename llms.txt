@@ -1,0 +1,21 @@
+# The Japanese Classroom
+
+> Practical guides to everyday Japanese school practices (tokkatsu, class meetings, cleaning time, school lunch, lesson study, bansho, the yōgo teacher) for teachers outside Japan. Written by Isamu Kita, who has taught in Japanese public elementary and high schools. Every article lists its sources and ends with steps for adapting the practice to a classroom outside Japan.
+
+## Start here
+- [What Is Tokkatsu?](https://infolocaleducation.github.io/japanese-classroom/what-is-tokkatsu.html): the "special activities" area of Japan's curriculum and how to run a class meeting
+- [15 Japanese Classroom Routines](https://infolocaleducation.github.io/japanese-classroom/japanese-classroom-routines.html): daily routines from morning meetings to reflection
+
+## Articles
+- [Why Japanese Students Clean Their Own Schools](https://infolocaleducation.github.io/japanese-classroom/japanese-students-clean-school.html)
+- [Kyūshoku: Japanese School Lunch](https://infolocaleducation.github.io/japanese-classroom/japanese-school-lunch-kyushoku.html)
+- [Lesson Study](https://infolocaleducation.github.io/japanese-classroom/japanese-lesson-study.html)
+- [Bansho: Planning the Blackboard](https://infolocaleducation.github.io/japanese-classroom/japanese-bansho-board-writing.html)
+- [The Yōgo Teacher](https://infolocaleducation.github.io/japanese-classroom/japanese-school-nurse-yogo-teacher.html)
+
+## Free resources
+- [Class Meeting Template](https://infolocaleducation.github.io/japanese-classroom/class-meeting-template.html): printable plan and record sheet
+
+## Optional
+- [About](https://infolocaleducation.github.io/japanese-classroom/about.html)
+- [All articles (RSS)](https://infolocaleducation.github.io/japanese-classroom/feed.xml)
