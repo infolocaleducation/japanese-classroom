@@ -2,7 +2,7 @@
 
 Photos from Isamu Kita's own classroom at a public elementary school in Fukuoka. Children's names are blurred; no photo shows a child's face.
 Use one when it genuinely fits the article: set `photo:`, `photo_alt:` and a factual `photo_caption:` that only describes what the description below says is visible. Never invent what happened in the photo. If none fits, use `photo_query:` for Unsplash instead.
-Already used as an article's main photo: class-meeting-board (Tokkatsu), cleaning-cupboard (cleaning), class-goal-poster (routines). Prefer unused ones.
+Already used as an article's main photo: class-meeting-board (Tokkatsu), cleaning-cupboard (cleaning), class-goal-poster (routines), teaching-math-lesson (bansho). Prefer unused ones.
 
 | File | What is visible | Good for |
 |---|---|---|

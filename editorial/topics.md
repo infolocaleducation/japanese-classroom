@@ -3,9 +3,6 @@
 Pick the first unchecked topic in Backlog each run (skip any already published). Add ideas you discover.
 
 ## Backlog (highest overseas interest first)
-- [ ] Lesson study (jugyō kenkyū): how Japanese teachers improve lessons together
-- [ ] The school nurse (yōgo kyōyu) and the health room: how Japanese schools look after children's health
-- [ ] Bansho: how Japanese teachers plan and use the blackboard
 - [ ] Structured problem solving in Japanese maths lessons (the "problem-solving lesson")
 - [ ] Shokuiku: food education and the diet and nutrition teacher
 - [ ] Sports day (undōkai): how a whole school plans one event together
@@ -29,3 +26,6 @@ Pick the first unchecked topic in Backlog each run (skip any already published).
 - 2026-12-09 japanese-students-clean-school — Why Japanese Students Clean Their Own Schools
 - 2026-12-09 japanese-school-lunch-kyushoku — Kyūshoku: School Lunch as a Daily Lesson
 - 2026-12-10 japanese-classroom-routines — 15 Japanese Classroom Routines
+- 2026-12-10 japanese-lesson-study — Lesson Study: How Japanese Teachers Improve Lessons Together
+- 2026-12-10 japanese-bansho-board-writing — Bansho: How Japanese Teachers Plan the Blackboard
+- 2026-12-10 japanese-school-nurse-yogo-teacher — The Yōgo Teacher
