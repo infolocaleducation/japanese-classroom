@@ -33,7 +33,7 @@ def signup(context="home"):
                 '<button class="btn" type="submit">Send me the printables</button></form>')
     else:
         form = '<p class="su-soon">Email sign-up opens soon.</p>'
-    return (f'<aside class="signup"><div><p class="kicker">Free for teachers</p><h2>{head}</h2>'
+    return (f'<aside class="signup"{' id="newsletter"' if context == "home" else ""}><div><p class="kicker">Free for teachers</p><h2>{head}</h2>'
             '<p>One short email a month: a new guide to a Japanese classroom practice and a printable you can use straight away. Unsubscribe any time.</p></div>'
             f'<div>{form}<p class="su-fine">We only use your email to send these letters. See our <a href="privacy.html">privacy policy</a>.</p></div></aside>')
 
@@ -65,7 +65,7 @@ def parse(path):
 
 def page(title, desc, body, canonical, extra_head="", image=""):
     og_img = f'<meta property="og:image" content="{BASE}/{image}">' if image else ""
-    nav = "".join(f'<a href="index.html#{re.sub(r"[^a-z]+","-",t.lower())}">{t}</a>' for t in ["Routines", "Tokkatsu", "School lunch"])
+    nav = '<a href="index.html#articles">Articles</a>' 
     return f"""<!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -82,7 +82,7 @@ def page(title, desc, body, canonical, extra_head="", image=""):
 <link rel="alternate" type="application/rss+xml" title="{SITE}" href="feed.xml">
 {extra_head}{ANALYTICS}</head><body>
 <header class="top"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">教</span><span>The Japanese <i>Classroom</i></span></a>
-<nav class="scroll">{nav}<a class="free" href="index.html#printables">Free printables</a><a href="about.html">About</a></nav></header>
+<nav class="scroll">{nav}<a class="free" href="index.html#printables">Free printables</a><a href="index.html#newsletter">Newsletter</a><a href="about.html">About</a></nav></header>
 {body}
 <footer class="foot"><div><strong>{SITE}</strong><p>{TAGLINE} Every article lists its sources; if you spot an error, tell us and we will fix it.</p></div>
 <nav><a href="index.html">Home</a><a href="index.html#printables">Free printables</a><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="feed.xml">RSS</a></nav></footer>
@@ -177,7 +177,7 @@ def build(pins=True):
 """
     home += f"""<section class="band printables" id="printables"><div><h2>Free printables</h2><p>Templates you can use in your class tomorrow. No sign-up needed.</p></div><div class="plist">{prints}</div></section>
 <section class="band">{signup("home")}</section>
-<section class="band list">{anchors}<div class="listhead"><h2>All articles</h2><div class="chips" role="group" aria-label="Filter by topic">{chips}</div></div>
+<section class="band list" id="articles"><div class="listhead"><h2>All articles</h2><div class="chips" role="group" aria-label="Filter by topic">{chips}</div></div>
 <div class="cards" id="grid">{''.join(card(p) for p in posts)}</div></section>
 <section class="band gallery"><div class="ghead"><p class="kicker">Inside a real Japanese classroom</p><h2>Photos from the author's own classroom</h2><p>Children's names have been blurred.</p></div><div class="gscroll">{gallery}</div></section>
 <section class="band aboutband"><img src="img/classroom/author-hallway.jpg" alt="Isamu Kita in a school hallway" width="880" height="1100"><div><p class="kicker">Who writes this</p><h2>A teacher in a small Japanese city, writing for teachers everywhere</h2><p>{esc(AUTHOR['bio'])}</p><a class="link" href="about.html">About this site →</a></div></section>
