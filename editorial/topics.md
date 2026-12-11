@@ -3,7 +3,6 @@
 Pick the first unchecked topic in Backlog each run (skip any already published). Add ideas you discover.
 
 ## Backlog (highest overseas interest first)
-- [ ] Structured problem solving in Japanese maths lessons (the "problem-solving lesson")
 - [ ] Shokuiku: food education and the diet and nutrition teacher
 - [ ] Sports day (undōkai): how a whole school plans one event together
 - [ ] Inclusive classrooms and universal design for learning in Japanese schools
@@ -26,6 +25,8 @@ Pick the first unchecked topic in Backlog each run (skip any already published).
 - [ ] GIGA School: one device per student
 - [ ] Morning and end-of-day meetings in depth, with a script
 - [ ] Indoor shoes (uwabaki) and the culture of a clean school
+- [ ] Japanese maths textbooks: why one problem a day and how units build (Tes 2026 reports UK teachers using Japanese textbooks; translated into English, Thai, Spanish)
+- [ ] Open-ended approach in maths (Isoda suggests it as an easier entry to problem solving; adopted in Thailand)
 
 ## Published
 - 2026-12-09 what-is-tokkatsu — What Is Tokkatsu?
@@ -35,3 +36,4 @@ Pick the first unchecked topic in Backlog each run (skip any already published).
 - 2026-12-10 japanese-lesson-study — Lesson Study: How Japanese Teachers Improve Lessons Together
 - 2026-12-10 japanese-bansho-board-writing — Bansho: How Japanese Teachers Plan the Blackboard
 - 2026-12-10 japanese-school-nurse-yogo-teacher — The Yōgo Teacher
+- 2026-12-11 japanese-problem-solving-math-lesson — The Japanese Problem-Solving Maths Lesson

@@ -9,3 +9,4 @@ Each automated role adds one line per run, newest at the bottom:
 - 2026-12-10 [editor] Added 17 own photos to the library (names blurred, no faces); thank-the-cooks poster added to kyushoku; 6 new backlog topics
 - 2026-12-10 [editor] Added 18 more photos with all faces blurred (children and adults)
 - 2026-12-10 [setup] Cloudflare Web Analytics beacon added to all pages
+- 2026-12-11 [editor] Published japanese-problem-solving-math-lesson
