@@ -3,7 +3,6 @@
 Pick the first unchecked topic in Backlog each run (skip any already published). Add ideas you discover.
 
 ## Backlog (highest overseas interest first)
-- [ ] Shokuiku: food education and the diet and nutrition teacher
 - [ ] Sports day (undōkai): how a whole school plans one event together
 - [ ] Inclusive classrooms and universal design for learning in Japanese schools
 - [ ] Walking to school in groups (shūdan tōkō) and children's independence
@@ -27,6 +26,7 @@ Pick the first unchecked topic in Backlog each run (skip any already published).
 - [ ] Indoor shoes (uwabaki) and the culture of a clean school
 - [ ] Japanese maths textbooks: why one problem a day and how units build (Tes 2026 reports UK teachers using Japanese textbooks; translated into English, Thai, Spanish)
 - [ ] Open-ended approach in maths (Isoda suggests it as an easier entry to problem solving; adopted in Thailand)
+- [ ] School gardens and growing food in life environment studies (MEXT 2026 shokuiku examples: Grade 2 classes grow vegetables that go into lunch)
 
 ## Published
 - 2026-12-09 what-is-tokkatsu — What Is Tokkatsu?
@@ -37,3 +37,4 @@ Pick the first unchecked topic in Backlog each run (skip any already published).
 - 2026-12-10 japanese-bansho-board-writing — Bansho: How Japanese Teachers Plan the Blackboard
 - 2026-12-10 japanese-school-nurse-yogo-teacher — The Yōgo Teacher
 - 2026-12-11 japanese-problem-solving-math-lesson — The Japanese Problem-Solving Maths Lesson
+- 2026-12-14 japanese-shokuiku-food-education — Shokuiku: How Japanese Schools Teach Children About Food
