@@ -229,6 +229,7 @@ cards.forEach(k=>k.hidden=!(f==='all'||k.dataset.topic===f))}}))}}</script>"""
         + [(f"{BASE}/{p['slug']}.html", p.get("updated", p["date"])) for p in posts]
     (DIST / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{u}</loc>{f'<lastmod>{d}</lastmod>' if d else ''}</url>\n" for u, d in urls) + "</urlset>\n")
+    (DIST / "sitemap.txt").write_text("".join(f"{u}\n" for u, _ in urls))  # plain-text sitemap, a fallback Search Console also accepts
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
     from email.utils import format_datetime
     from datetime import datetime, timezone, timedelta
