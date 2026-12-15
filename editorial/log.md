@@ -14,3 +14,4 @@ Each automated role adds one line per run, newest at the bottom:
 - 2026-12-14 [report] Weekly report sent
 - 2026-12-14 [editor] Published japanese-shokuiku-food-education
 - 2026-12-15 [seo] Shortened titles/descriptions and added internal links in 5 articles (what-is-tokkatsu, japanese-lesson-study, japanese-bansho-board-writing, japanese-school-nurse-yogo-teacher, japanese-school-lunch-kyushoku; new links to japanese-shokuiku-food-education); 3 backlog topics added (classroom jobs, class goals, first-weeks community building). Next: descriptions of japanese-students-clean-school and japanese-classroom-routines are still long
+- 2026-12-15 [monetization] Free printable cleaning-rotation-chart for japanese-students-clean-school

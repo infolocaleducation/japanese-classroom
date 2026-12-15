@@ -6,6 +6,7 @@ tag: Daily routines
 minutes: 6
 kanji: 掃除
 icon: broom
+printable: cleaning-rotation-chart
 short: Why Students Clean Their School
 photo_query: school hallway cleaning broom
 photo: img/classroom/cleaning-cupboard.jpg

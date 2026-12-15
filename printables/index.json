@@ -2,5 +2,9 @@
   "class-meeting-template": {
     "title": "Class Meeting Template",
     "description": "A one-page plan for a student-chaired class meeting, plus a record sheet."
+  },
+  "cleaning-rotation-chart": {
+    "title": "Classroom Cleaning Rotation Chart",
+    "description": "A weekly job chart for a 10-minute class cleaning routine, plus a group check-out sheet."
   }
 }
