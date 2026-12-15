@@ -39,7 +39,12 @@ def signup(context="home"):
 
 # Contact address comes from the CONTACT_EMAIL environment variable (a GitHub Actions variable), not from this file.
 _CFT = CONF.get("cf_beacon_token", "").strip()
-ANALYTICS = (f"<script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" data-cf-beacon='{{\"token\": \"{_CFT}\"}}'></script>") if _CFT else ""
+# Visiting any page with ?me=1 marks this browser as the owner's and stops counting it; ?me=0 counts it again.
+ANALYTICS = ("<script>(function(){try{var q=new URLSearchParams(location.search).get('me');"
+             "if(q==='1')localStorage.setItem('jc_owner','1');if(q==='0')localStorage.removeItem('jc_owner');"
+             "if(localStorage.getItem('jc_owner')==='1')return;}catch(e){}"
+             "var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';"
+             f"s.setAttribute('data-cf-beacon','{{\"token\": \"{_CFT}\"}}');document.head.appendChild(s);}})();</script>") if _CFT else ""
 _CONTACT = os.environ.get("CONTACT_EMAIL", "").strip()
 CONTACT_LINE = f"email us at {html.escape(_CONTACT)}" if _CONTACT else "reply to any of our emails and we will delete it"
 CONTACT_SHORT = html.escape(_CONTACT) if _CONTACT else "To reach us, reply to any of our emails."
@@ -63,8 +68,12 @@ def parse(path):
     meta["toc"] = [t for t in toc if t[1] != "Sources"]
     return meta
 
-def page(title, desc, body, canonical, extra_head="", image=""):
-    og_img = f'<meta property="og:image" content="{BASE}/{image}">' if image else ""
+def page(title, desc, body, canonical, extra_head="", image="", og_type="article"):
+    image = image or "img/classroom/classroom-evening.jpg"
+    og_img = (f'<meta property="og:image" content="{BASE}/{image}"><meta property="og:url" content="{canonical}">'
+              f'<meta property="og:site_name" content="{SITE}"><meta name="twitter:card" content="summary_large_image">'
+              f'<meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(desc)}">'
+              f'<meta name="twitter:image" content="{BASE}/{image}">')
     nav = '<a href="index.html#articles">Articles</a>' 
     return f"""<!DOCTYPE html>
 <html lang="en"><head>
@@ -73,7 +82,7 @@ def page(title, desc, body, canonical, extra_head="", image=""):
 <meta name="claude:search" content="An English-language magazine-style website for teachers outside Japan about Japanese classroom routines such as class meetings, student cleaning and school lunch duty. Readers browse illustrated article cards by topic, read practical guides with sources, and print free classroom templates. Chalkboard-green illustrations with chalk-yellow accents; a teaching blog or resource site.">
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{canonical}">
-<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="article">{og_img}
+<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="{og_type}">{og_img}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Shippori+Mincho+B1:wght@600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
@@ -114,8 +123,11 @@ def build(pins=True):
 
     for p in posts:
         ld = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": p["title"], "description": p["description"],
-                         "datePublished": p["date"], "author": {"@type": "Person", "name": AUTHOR["name"]},
-                         "image": f"{BASE}/pins/{p['slug']}.png", "publisher": {"@type": "Organization", "name": SITE}})
+                         "datePublished": p["date"], "dateModified": p.get("updated", p["date"]),
+                         "image": f"{BASE}/pins/{p['slug']}.png", "mainEntityOfPage": f"{BASE}/{p['slug']}.html", "inLanguage": "en",
+                         "author": {"@type": "Person", "name": AUTHOR["name"], "url": f"{BASE}/about.html", "jobTitle": "Teacher",
+                                    "worksFor": {"@type": "Organization", "name": "Local Education"}},
+                         "publisher": {"@type": "Organization", "name": SITE, "logo": {"@type": "ImageObject", "url": f"{BASE}/icon-192.png"}}})
         toc = "".join(f'<a href="#{i}">{esc(t)}</a>' for i, t in p["toc"])
         related = "".join(card(q) for q in posts if q is not p)[:99999]
         pb = printable_box(p["printable"]) if p.get("printable") else ""
@@ -184,7 +196,9 @@ def build(pins=True):
 <script>{{const cs=document.querySelectorAll('.chip'),cards=document.querySelectorAll('#grid .card');
 cs.forEach(c=>c.addEventListener('click',()=>{{cs.forEach(x=>x.classList.toggle('on',x===c));const f=c.dataset.f;
 cards.forEach(k=>k.hidden=!(f==='all'||k.dataset.topic===f))}}))}}</script>"""
-    (DIST / "index.html").write_text(page(f"{SITE}: Japanese classroom routines for teachers", TAGLINE, home, f"{BASE}/"), encoding="utf-8")
+    (DIST / "index.html").write_text(page(f"{SITE}: Japanese classroom routines for teachers", TAGLINE, home, f"{BASE}/",
+        f'<script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": BASE + "/", "description": TAGLINE, "publisher": {"@type": "Organization", "name": "Local Education", "address": {"@type": "PostalAddress", "addressLocality": "Tagawa", "addressRegion": "Fukuoka", "addressCountry": "JP"}}})}</script>\n',
+        og_type="website"), encoding="utf-8")
 
     about = f"""<main class="about">
 <section class="about-hero band"><div class="about-copy"><p class="kicker">About this site</p>
@@ -210,11 +224,17 @@ cards.forEach(k=>k.hidden=!(f==='all'||k.dataset.topic===f))}}))}}</script>"""
 <h2>Contact</h2><p>Local Education, 558-3-A202 Ita, Tagawa, Fukuoka 825-0002, Japan. {CONTACT_SHORT}</p></div></div></main>"""
     (DIST / "privacy.html").write_text(page(f"Privacy policy | {SITE}", "How The Japanese Classroom handles your data.", privacy, f"{BASE}/privacy.html"), encoding="utf-8")
 
-    urls = [f"{BASE}/", f"{BASE}/about.html", f"{BASE}/privacy.html"] + [f"{BASE}/{k}.html" for k in PRINTABLES] + [f"{BASE}/{p['slug']}.html" for p in posts]
+    newest = max(p.get("updated", p["date"]) for p in posts)
+    urls = [(f"{BASE}/", newest), (f"{BASE}/about.html", ""), (f"{BASE}/privacy.html", "")] + [(f"{BASE}/{k}.html", "") for k in PRINTABLES] \
+        + [(f"{BASE}/{p['slug']}.html", p.get("updated", p["date"])) for p in posts]
     (DIST / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
+        + "".join(f"<url><loc>{u}</loc>{f'<lastmod>{d}</lastmod>' if d else ''}</url>\n" for u, d in urls) + "</urlset>\n")
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
-    items = "".join(f"<item><title>{esc(p['title'])}</title><link>{BASE}/{p['slug']}.html</link><description>{esc(p['description'])}</description></item>" for p in posts)
+    from email.utils import format_datetime
+    from datetime import datetime, timezone, timedelta
+    rfc = lambda d: format_datetime(datetime.strptime(d, "%Y-%m-%d").replace(hour=9, tzinfo=timezone(timedelta(hours=9))))
+    items = "".join(f"<item><title>{esc(p['title'])}</title><link>{BASE}/{p['slug']}.html</link><guid>{BASE}/{p['slug']}.html</guid>"
+                    f"<pubDate>{rfc(p['date'])}</pubDate><description>{esc(p['description'])}</description></item>" for p in posts)
     (DIST / "feed.xml").write_text(f'<?xml version="1.0"?><rss version="2.0"><channel><title>{SITE}</title><link>{BASE}/</link><description>{TAGLINE}</description>{items}</channel></rss>')
     # llms.txt: a plain guide to the site for AI assistants, regenerated on every build
     lines = [f"# {SITE}", "", f"> Practical guides to everyday Japanese school practices for teachers outside Japan, written by {AUTHOR['name']}, "
