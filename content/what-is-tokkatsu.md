@@ -1,6 +1,6 @@
 ---
-title: What Is Tokkatsu? The Japanese Model of Whole-Child Education, Explained for Teachers
-description: Tokkatsu ("special activities") is the part of the Japanese curriculum where students run class meetings, councils, events and daily duties. Here is what it includes, why other countries are adopting it, and how to try it in your own classroom.
+title: What Is Tokkatsu? Japan's Whole-Child Education Model, Explained
+description: Tokkatsu is the part of Japan's curriculum where students run class meetings, councils, events and daily duties. What it includes and how to try it in class.
 date: 2026-12-09
 tag: Tokkatsu
 minutes: 7
@@ -29,7 +29,7 @@ The Course of Study groups tokkatsu into a few areas. In elementary school there
 | Club activities | Children of different ages pursue a shared interest together (elementary school) |
 | School events | Sports day, ceremonies, school trips, cultural festivals, volunteer days |
 
-Daily routines such as morning and end-of-day homeroom meetings, serving school lunch and cleaning the school are also commonly organised as part of this framework. In junior high and high school, club activities move outside the formal tokkatsu curriculum, but the other areas continue.
+Daily routines such as [morning and end-of-day homeroom meetings](japanese-classroom-routines.html), [serving school lunch](japanese-school-lunch-kyushoku.html) and [cleaning the school](japanese-students-clean-school.html) are also commonly organised as part of this framework. In junior high and high school, club activities move outside the formal tokkatsu curriculum, but the other areas continue.
 
 What ties these together is not the activity itself but the approach: **students do the planning, deciding and reflecting, and the teacher designs the conditions for that to happen.**
 

@@ -1,5 +1,5 @@
 ---
-title: The Yōgo Teacher: How Japanese Schools Look After Children's Health (and What Your School Can Borrow)
+title: The Yōgo Teacher: How Japanese Schools Look After Children's Health
 description: Every Japanese elementary school has a health room run by a yōgo teacher, part nurse, part counsellor, part teacher. What the role involves and ideas to borrow.
 date: 2026-12-10
 tag: Health
@@ -70,7 +70,7 @@ Most schools outside Japan cannot create a new teaching post. You can still borr
 1. **Run a two-minute morning health check.** At registration, ask each child "How are you today?" and note anyone who is unwell, tired or upset. Share the notes with whoever looks after health in your school.
 2. **Make one place the health base.** A corner of a room is enough: a first aid kit, a chair, a record book. Make sure every child knows where it is and who is there.
 3. **Keep a simple visit log.** Date, child, reason, what was done. Patterns, such as the same child every Monday, are often more important than any single visit.
-4. **Connect health and teaching.** Invite your school nurse or health lead to co-teach a lesson on sleep, handwashing or emotions.
+4. **Connect health and teaching.** Invite your school nurse or health lead to co-teach a lesson on sleep, handwashing or emotions. For food and eating, see how Japanese schools approach [shokuiku](japanese-shokuiku-food-education.html) and [school lunch](japanese-school-lunch-kyushoku.html).
 5. **Send a monthly health newsletter.** One page for families: seasonal illnesses, sleep, eating, a tip for wellbeing.
 6. **Agree how concerns are shared.** Decide who passes on what, to whom, and how quickly, in line with your safeguarding policy.
 

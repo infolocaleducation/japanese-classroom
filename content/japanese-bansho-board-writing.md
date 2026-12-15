@@ -1,5 +1,5 @@
 ---
-title: Bansho: How Japanese Teachers Plan the Blackboard (with a Simple Layout You Can Copy)
+title: Bansho: How Japanese Teachers Plan the Blackboard (Layout to Copy)
 description: In Japan, the board is planned as carefully as the lesson. What bansho is, why teachers use it, what a real board looks like, and a simple layout to try tomorrow.
 date: 2026-12-10
 tag: Teaching
@@ -19,7 +19,7 @@ Teachers outside Japan have been noticing. In Ontario, Canada, the provincial ma
 
 ## Why Japanese teachers plan the board
 
-**The board is the class's shared memory.** In a Japanese lesson, especially a problem-solving maths lesson, students spend time working out their own solutions. The teacher then puts several solutions on the board side by side, and the class compares them. This whole-class discussion is called **neriage** ("kneading up" ideas). Researchers describe neriage as the heart of the Japanese problem-solving lesson, and the board is what makes it possible: students can see every idea at once and talk about how they connect.
+**The board is the class's shared memory.** In a Japanese lesson, especially a [problem-solving maths lesson](japanese-problem-solving-math-lesson.html), students spend time working out their own solutions. The teacher then puts several solutions on the board side by side, and the class compares them. This whole-class discussion is called **neriage** ("kneading up" ideas). Researchers describe neriage as the heart of the Japanese problem-solving lesson, and the board is what makes it possible: students can see every idea at once and talk about how they connect.
 
 **It mirrors the lesson structure.** Japanese guidance on everyday teaching stresses a lesson that starts with a clear goal (*meate*) and ends with a matching summary (*matome*) and reflection (*furikaeri*). Tottori Prefecture's guide for teachers, for example, suggests writing the goal and summary so that they match, and fitting the whole lesson on one board.
 
@@ -29,7 +29,7 @@ Teachers outside Japan have been noticing. In Ontario, Canada, the provincial ma
 
 Bansho is part of normal teacher training in Japan. Prefectural education centres publish guidance on it, and some, such as Yamaguchi Prefecture, encourage a **"board-plan lesson plan"** (*bansho-gata shidōan*): a one-page lesson plan built around a drawing of the planned board, showing the goal, the summary, the expected flow of the lesson and the ideas students are likely to suggest.
 
-Researchers also use the board to study teaching. Because the final board records the lesson, teachers doing lesson study often photograph it and compare it with the original plan to ask why the lesson went differently.
+Researchers also use the board to study teaching. Because the final board records the lesson, teachers doing [lesson study](japanese-lesson-study.html) often photograph it and compare it with the original plan to ask why the lesson went differently.
 
 Japanese classrooms are changing too. Many now have a large screen beside the board, and Okinawa's guidance, for example, asks teachers to use students' own devices every day alongside linking the board to their notes. The chalkboard has not disappeared, though: it is still where the lesson's thinking is laid out.
 

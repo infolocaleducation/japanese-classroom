@@ -1,6 +1,6 @@
 ---
-title: Lesson Study: How Japanese Teachers Improve Lessons Together (and How Your School Can Start)
-description: Lesson study (jugyō kenkyū) is how Japanese teachers have improved teaching for over a century. What it really involves, what gets lost abroad, and a first cycle for your school.
+title: Lesson Study: How Japanese Teachers Improve Lessons Together
+description: Lesson study (jugyō kenkyū) is how Japanese teachers have improved teaching for over a century. What it involves and how to run a first cycle at your school.
 date: 2026-12-10
 tag: Teaching
 minutes: 9
@@ -91,7 +91,7 @@ You do not need a national system to start. You do need to keep the research par
 Japanese schools usually hold several research lessons a year around one theme; the Tokyo school mentioned above scheduled three between October and December, one for each age group. For a first try, one full cycle in a term is realistic.
 
 **Is lesson study only for maths?**
-No. It is used across all subjects in Japan, but much of the English-language research and resources focus on maths.
+No. It is used across all subjects in Japan, but much of the English-language research and resources focus on maths. For two lesson features that research lessons often look at, see [the Japanese problem-solving maths lesson](japanese-problem-solving-math-lesson.html) and [bansho, the planned blackboard](japanese-bansho-board-writing.html).
 
 **What if we don't have an outside expert?**
 Use the best expertise you can reach: a subject lead from another school, a local university, or published research on the topic you have chosen. The point is to bring knowledge from outside the group into the discussion.

@@ -1,6 +1,6 @@
 ---
 title: Kyūshoku: How Japanese School Lunch Became a Daily Lesson
-description: Japanese school lunch is planned by nutrition teachers, served by students and treated as part of the curriculum. Here is how kyūshoku works, the law behind it, and ideas you can adapt even without a school kitchen.
+description: Japanese school lunch is planned by nutrition teachers, served by students and part of the curriculum. How kyūshoku works and ideas to adapt at your school.
 date: 2026-12-09
 tag: School lunch
 minutes: 6
@@ -16,7 +16,7 @@ In Japan, lunch is not a break from school. It is part of school. Students serve
 
 - **It is backed by law.** The School Lunch Act was enacted in 1954, after the Second World War, when many children were malnourished. A major revision (in force from 2009) set out seven objectives, ranging from good nutrition to a cooperative, considerate spirit and understanding of traditional and local food culture.
 - **It is almost universal at elementary level.** According to MEXT survey data from 2014, school lunch was served in 99.2% of elementary schools and 87.9% of junior high schools.
-- **Professionals plan the menus.** Since 2005, schools can employ *diet and nutrition teachers*, who hold both a nutritionist qualification and a teaching licence. They plan menus and also teach lessons about food.
+- **Professionals plan the menus.** Since 2005, schools can employ *diet and nutrition teachers*, who hold both a nutritionist qualification and a teaching licence. They plan menus and also teach lessons about food (see [Shokuiku: How Japanese Schools Teach Children About Food](japanese-shokuiku-food-education.html)).
 - **It is part of the curriculum.** Guidance during school lunch is treated as part of tokkatsu, the "special activities" area of the national curriculum (see [What Is Tokkatsu?](what-is-tokkatsu.html)).
 
 ## What lunchtime looks like
@@ -44,7 +44,7 @@ A typical meal follows the Japanese pattern of a staple (often rice), a main dis
 Most schools outside Japan cannot copy the full system. You can still borrow its educational parts.
 
 1. **Eat together once a week.** Even with packed lunches, a class lunch in the classroom with the teacher at a group table changes the atmosphere.
-2. **Create a lunch duty rota.** Students wipe tables, hand out cutlery or water, and lead the clean-up. Rotate weekly.
+2. **Create a [lunch duty rota](japanese-classroom-routines.html).** Students wipe tables, hand out cutlery or water, and lead the clean-up. Rotate weekly.
 3. **Add a shared greeting.** A short phrase of thanks before and after eating, in your own language, gives lunch a clear start and finish.
 4. **Tell the story of the food.** Once a month, share where one ingredient came from, or invite a cook, farmer or parent to talk.
 5. **Make waste visible.** Let a student team measure leftover food for a week and report back at a class meeting.

@@ -27,6 +27,9 @@ Pick the first unchecked topic in Backlog each run (skip any already published).
 - [ ] Japanese maths textbooks: why one problem a day and how units build (Tes 2026 reports UK teachers using Japanese textbooks; translated into English, Thai, Spanish)
 - [ ] Open-ended approach in maths (Isoda suggests it as an easier entry to problem solving; adopted in Thailand)
 - [ ] School gardens and growing food in life environment studies (MEXT 2026 shokuiku examples: Grade 2 classes grow vegetables that go into lunch)
+- [ ] Classroom jobs the Japanese way: daily duty (nicchoku/tōban) and student-created class committees (kakari katsudō) ("classroom jobs"/"job chart" is a heavily covered teacher search: WeAreTeachers, Edutopia, HMH lists)
+- [ ] Class goals (gakkyū mokuhyō): how a Japanese class writes and uses a shared goal (CASEL lists "shared class goals" as an SEL practice; we have the class-goal-poster photo)
+- [ ] Building class community in the first weeks: how Japanese teachers start the school year (gakkyū-zukuri) ("classroom community building" and "SEL in the first six weeks" are common searches)
 
 ## Published
 - 2026-12-09 what-is-tokkatsu — What Is Tokkatsu?
