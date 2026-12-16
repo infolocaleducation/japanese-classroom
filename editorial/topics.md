@@ -3,7 +3,6 @@
 Pick the first unchecked topic in Backlog each run (skip any already published). Add ideas you discover.
 
 ## Backlog (highest overseas interest first)
-- [ ] Sports day (undōkai): how a whole school plans one event together
 - [ ] Inclusive classrooms and universal design for learning in Japanese schools
 - [ ] Walking to school in groups (shūdan tōkō) and children's independence
 - [ ] Moral education (tokubetsu no kyōka dōtoku): what is taught and how
@@ -30,6 +29,8 @@ Pick the first unchecked topic in Backlog each run (skip any already published).
 - [ ] Classroom jobs the Japanese way: daily duty (nicchoku/tōban) and student-created class committees (kakari katsudō) ("classroom jobs"/"job chart" is a heavily covered teacher search: WeAreTeachers, Edutopia, HMH lists)
 - [ ] Class goals (gakkyū mokuhyō): how a Japanese class writes and uses a shared goal (CASEL lists "shared class goals" as an SEL practice; we have the class-goal-poster photo)
 - [ ] Building class community in the first weeks: how Japanese teachers start the school year (gakkyū-zukuri) ("classroom community building" and "SEL in the first six weeks" are common searches)
+- [ ] Heat safety in Japanese schools: WBGT rules for PE, sports day and outdoor play (boards of education now set heat-index cut-offs, e.g. Matsuyama 2025; heat is a growing concern for schools worldwide)
+- [ ] Mixed-age groups (tate-wari): how Japanese schools pair older and younger children all year (undōkai colour teams cross grades; strong interest in buddy/peer mentoring programmes abroad)
 
 ## Published
 - 2026-12-09 what-is-tokkatsu — What Is Tokkatsu?
@@ -41,3 +42,4 @@ Pick the first unchecked topic in Backlog each run (skip any already published).
 - 2026-12-10 japanese-school-nurse-yogo-teacher — The Yōgo Teacher
 - 2026-12-11 japanese-problem-solving-math-lesson — The Japanese Problem-Solving Maths Lesson
 - 2026-12-14 japanese-shokuiku-food-education — Shokuiku: How Japanese Schools Teach Children About Food
+- 2026-12-16 japanese-sports-day-undokai — How Japanese Schools Plan Sports Day (Undōkai) Together
