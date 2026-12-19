@@ -88,6 +88,7 @@ def page(title, desc, body, canonical, extra_head="", image="", og_type="article
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="p:domain_verify" content="089151b3c5eb1de908f35ae2b0270361">
 <link rel="alternate" type="application/rss+xml" title="{SITE}" href="feed.xml">
 {extra_head}{ANALYTICS}</head><body>
 <header class="top"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">教</span><span>The Japanese <i>Classroom</i></span></a>
@@ -234,8 +235,11 @@ cards.forEach(k=>k.hidden=!(f==='all'||k.dataset.topic===f))}}))}}</script>"""
     from email.utils import format_datetime
     from datetime import datetime, timezone, timedelta
     rfc = lambda d: format_datetime(datetime.strptime(d, "%Y-%m-%d").replace(hour=9, tzinfo=timezone(timedelta(hours=9))))
+    def pin(p):  # Pinterest's RSS auto-publish takes each Pin's image from <enclosure>
+        f = DIST / "pins" / f"{p['slug']}.png"
+        return f'<enclosure url="{BASE}/pins/{p["slug"]}.png" length="{f.stat().st_size}" type="image/png"/>' if f.exists() else ""
     items = "".join(f"<item><title>{esc(p['title'])}</title><link>{BASE}/{p['slug']}.html</link><guid>{BASE}/{p['slug']}.html</guid>"
-                    f"<pubDate>{rfc(p['date'])}</pubDate><description>{esc(p['description'])}</description></item>" for p in posts)
+                    f"<pubDate>{rfc(p['date'])}</pubDate><description>{esc(p['description'])}</description>{pin(p)}</item>" for p in posts)
     (DIST / "feed.xml").write_text(f'<?xml version="1.0"?><rss version="2.0"><channel><title>{SITE}</title><link>{BASE}/</link><description>{TAGLINE}</description>{items}</channel></rss>')
     # llms.txt: a plain guide to the site for AI assistants, regenerated on every build
     lines = [f"# {SITE}", "", f"> Practical guides to everyday Japanese school practices for teachers outside Japan, written by {AUTHOR['name']}, "
