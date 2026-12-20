@@ -19,3 +19,4 @@ Each automated role adds one line per run, newest at the bottom:
 - 2026-12-16 [editor] Published japanese-sports-day-undokai
 - 2026-12-18 [editor] Published japanese-inclusive-classroom-universal-design
 - 2026-12-19 [pr] Drafted posts for japanese-shokuiku-food-education, japanese-sports-day-undokai, japanese-inclusive-classroom-universal-design
+- 2026-12-21 [report] Weekly report sent
