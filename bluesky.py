@@ -5,7 +5,8 @@ Text: social/bluesky_posts.json ({"slug", "text"}) if the article has an entry t
 otherwise built from the article's front matter (short title + description + hashtag).
 The link goes in a card (title, description, landscape card image), so it is always the direct site URL.
 State: social/bluesky_posted.json. Secrets: BLUESKY_HANDLE, BLUESKY_APP_PASSWORD.
-Usage: python3 bluesky.py [--dry-run] [--slug SLUG]
+Usage: python3 bluesky.py [--dry-run] [--slug SLUG] [--replace]
+--replace deletes the earlier post of that slug (made by this bot) before posting it again.
 """
 import io, json, os, re, sys, datetime, urllib.request
 from pathlib import Path
@@ -66,6 +67,7 @@ def rich_text(text):
 
 def main():
     dry = "--dry-run" in sys.argv
+    replace = "--replace" in sys.argv
     only = sys.argv[sys.argv.index("--slug") + 1] if "--slug" in sys.argv else None
     custom = {p["slug"]: p["text"] for p in json.loads(POSTS.read_text(encoding="utf-8"))}
     order = [p["slug"] for p in json.loads(POSTS.read_text(encoding="utf-8"))]
@@ -79,6 +81,8 @@ def main():
     queue = [s for s in order + rest if s in articles and s not in done and articles[s].get("date", "") <= today]
     if only:
         queue = [only] if only in articles else []
+    elif replace:
+        sys.exit("--replace needs --slug")
     if not queue:
         print("nothing to post"); return
 
@@ -96,13 +100,19 @@ def main():
     from atproto import Client, models
     client = Client()
     client.login(os.environ["BLUESKY_HANDLE"].strip().lstrip("@"), os.environ["BLUESKY_APP_PASSWORD"].strip())
+    if replace:
+        for old in [p for p in state["posted"] if p["slug"] == slug]:
+            rkey = old["post"].rstrip("/").rsplit("/", 1)[-1]
+            client.delete_post(old.get("uri") or f"at://{client.me.did}/app.bsky.feed.post/{rkey}")
+            state["posted"].remove(old)
+            print(f"deleted earlier post: {old['post']}")
     thumb = thumb_bytes(slug)
     blob = client.upload_blob(thumb).blob if thumb else None
     card = models.AppBskyEmbedExternal.Main(external=models.AppBskyEmbedExternal.External(
         uri=url, title=meta["title"], description=meta["description"], thumb=blob))
     res = client.send_post(text=rich_text(text), embed=card, langs=["en"])
     web = f"https://bsky.app/profile/{client.me.handle}/post/{res.uri.rsplit('/', 1)[-1]}"
-    state["posted"].append({"slug": slug, "date": today, "post": web})
+    state["posted"].append({"slug": slug, "date": today, "post": web, "uri": res.uri})
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"posted: {web}")
 

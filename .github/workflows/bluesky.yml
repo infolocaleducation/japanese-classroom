@@ -7,27 +7,48 @@ on:
       slug:
         description: "Post this article now (leave empty for the next one in the queue)"
         required: false
+      replace:
+        description: "Delete this article's earlier post first (needs slug)"
+        type: boolean
+        default: false
+      task:
+        description: "What to run"
+        type: choice
+        options: [both, post, follow]
+        default: both
 permissions:
   contents: write
 concurrency: { group: bluesky, cancel-in-progress: false }
 jobs:
-  post:
+  run:
     runs-on: ubuntu-latest
+    env:
+      BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+      BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+      TASK: ${{ github.event.inputs.task || 'both' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install atproto pillow
       - name: Post one article
+        if: env.TASK != 'follow'
         env:
-          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
-          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
           SLUG: ${{ github.event.inputs.slug }}
+          REPLACE: ${{ github.event.inputs.replace }}
         run: |
-          if [ -n "$SLUG" ]; then python bluesky.py --slug "$SLUG"; else python bluesky.py; fi
-      - name: Save what was posted
+          args=""
+          if [ -n "$SLUG" ]; then args="--slug $SLUG"; fi
+          if [ "$REPLACE" = "true" ]; then args="$args --replace"; fi
+          python bluesky.py $args
+      - name: Follow a few teachers
+        if: env.TASK != 'post'
+        continue-on-error: true
+        run: python bluesky_follow.py
+      - name: Save state
+        if: always()
         run: |
           git config user.name "site-bot"; git config user.email "site-bot@users.noreply.github.com"
-          git add social/bluesky_posted.json
-          git commit -m "Bluesky: posted [skip ci]" || exit 0
+          git add social/
+          git commit -m "Bluesky: update state [skip ci]" || exit 0
           git pull --rebase && git push
