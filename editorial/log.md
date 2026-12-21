@@ -21,3 +21,4 @@ Each automated role adds one line per run, newest at the bottom:
 - 2026-12-19 [pr] Drafted posts for japanese-shokuiku-food-education, japanese-sports-day-undokai, japanese-inclusive-classroom-universal-design
 - 2026-12-21 [report] Weekly report sent
 - 2026-12-21 [setup] All 11 articles' social drafts collected into one Claude doc with direct links (old emailed drafts had expiring google.com/url links); PR role now appends to that doc
+- 2026-12-21 [setup] Bluesky auto-posting: one article a day at 22:07 JST (bluesky.py, workflow bluesky.yml), 11 drafted posts queued

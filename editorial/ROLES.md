@@ -19,6 +19,7 @@ None of them publishes anything outside the site, posts on social media, emails 
 
 ## PR rules
 - Drafts only. Isamu posts them himself.
+- Bluesky is posted automatically (one article a day, bluesky.py). When drafting posts for a new article, also add {"slug", "text"} to social/bluesky_posts.json: the X text without the URL (the link goes in a card), 300 characters max.
 - Links: only direct site URLs (https://infolocaleducation.github.io/japanese-classroom/<slug>.html or /pins/<slug>.png) for slugs that exist in content/. Never copy drafts or links out of Gmail: Gmail rewrites them to google.com/url?q=... redirects that expire and show an error.
 - Per new article: Pinterest (title ≤100 chars, description ≤500 chars, natural keywords), X (≤280 chars), one longer post for LinkedIn/Facebook teacher groups (≤120 words, no hard sell).
 - Newsletter (first Saturday of the month): subject, preview text, 150–250 words, links to the month's articles and the newest printable.

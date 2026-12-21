@@ -6,4 +6,5 @@ English-language site about Japanese school practices for teachers outside Japan
 - `printables/*.html` — free printable pages
 - `build.py` — builds `dist/` (pages, cover art, Pinterest pins, sitemap, RSS)
 - `photos.py` — picks an Unsplash photo per article (needs the `UNSPLASH_ACCESS_KEY` secret)
+- `bluesky.py` + `.github/workflows/bluesky.yml` — posts one article a day to Bluesky (22:07 JST), oldest unposted first; texts in `social/bluesky_posts.json` (new articles fall back to title + description), what was posted in `social/bluesky_posted.json`. Secrets: `BLUESKY_HANDLE`, `BLUESKY_APP_PASSWORD`
 - `.github/workflows/deploy.yml` — on every push to `main`: pick photos, build, publish to GitHub Pages
