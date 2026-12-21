@@ -59,6 +59,66 @@
       "handle": "middleweb.bsky.social",
       "date": "2026-12-21",
       "via": "#edusky"
+    },
+    {
+      "did": "did:plc:g6r3zphh5ircvqqzet524dkn",
+      "handle": "benjaminludwig.com",
+      "date": "2026-12-21",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:etrxdl7xegdzx64gsfqnm6zp",
+      "handle": "ryan7read.bsky.social",
+      "date": "2026-12-21",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:46gj7riwrifrjjhdbmhf3xtt",
+      "handle": "msjenalexander.bsky.social",
+      "date": "2026-12-21",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:hmok2ty2usdxxclvja73m4ok",
+      "handle": "marcusluther.bsky.social",
+      "date": "2026-12-21",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:l3dv5ipwex5loyzde77hoya6",
+      "handle": "justequations.bsky.social",
+      "date": "2026-12-21",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:diklsd4vjj47d5ftp7jsw6tc",
+      "handle": "flippingphysics.bsky.social",
+      "date": "2026-12-21",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:o3nbi7xcdnxu5ngmb3sx5yjf",
+      "handle": "njberky.bsky.social",
+      "date": "2026-12-21",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:3tx2jbbtbt3nsm6nzf4gjdkw",
+      "handle": "dlaufenberg.bsky.social",
+      "date": "2026-12-21",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:rmwtx6k7ob45dewcn35gge77",
+      "handle": "librilearn.bsky.social",
+      "date": "2026-12-21",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:2iocwegrb76pjbjg7wurwgej",
+      "handle": "mrneibauer.bsky.social",
+      "date": "2026-12-21",
+      "via": "#edusky"
     }
   ]
 }
