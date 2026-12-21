@@ -150,12 +150,18 @@ def build(pins=True):
 <p class="pinit">Saving ideas on Pinterest? <a href="pins/{p['slug']}.png">Open the pin image</a> for this article.</p></div></div>
 <section class="band more-reads"><h2>Keep reading</h2><div class="cards">{related}</div></section></main>"""
         (DIST / f"{p['slug']}.html").write_text(page(f"{p['title']} | {SITE}", p["description"], body, f"{BASE}/{p['slug']}.html",
-            f'<script type="application/ld+json">{ld}</script>\n', f"pins/{p['slug']}.png"), encoding="utf-8")
+            f'<script type="application/ld+json">{ld}</script>\n', f"cards/{p['slug']}.png"), encoding="utf-8")
         if pins:
             svg = DIST / "pins" / f"{p['slug']}.svg"
             svg.write_text(cover(p, 1000, 1500), encoding="utf-8")
             subprocess.run(["rsvg-convert", "-w", "1000", "-o", str(svg.with_suffix(".png")), str(svg)], check=True)
             svg.unlink()
+            # landscape 1200x630 card for link previews (X, Bluesky, Facebook, LinkedIn)
+            (DIST / "cards").mkdir(exist_ok=True)
+            csvg = DIST / "cards" / f"{p['slug']}.svg"
+            csvg.write_text(cover(p, 1200, 630), encoding="utf-8")
+            subprocess.run(["rsvg-convert", "-w", "1200", "-o", str(csvg.with_suffix(".png")), str(csvg)], check=True)
+            csvg.unlink()
 
     for key, (t, d) in PRINTABLES.items():
         frag = (ROOT / "printables" / f"{key}.html").read_text(encoding="utf-8")

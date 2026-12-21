@@ -3,7 +3,7 @@
 
 Text: social/bluesky_posts.json ({"slug", "text"}) if the article has an entry there,
 otherwise built from the article's front matter (short title + description + hashtag).
-The link goes in a card (title, description, pin image), so it is always the direct site URL.
+The link goes in a card (title, description, landscape card image), so it is always the direct site URL.
 State: social/bluesky_posted.json. Secrets: BLUESKY_HANDLE, BLUESKY_APP_PASSWORD.
 Usage: python3 bluesky.py [--dry-run] [--slug SLUG]
 """
@@ -39,15 +39,15 @@ def default_text(meta):
 
 
 def thumb_bytes(slug):
-    """Pin image as JPEG under Bluesky's ~1 MB blob limit."""
+    """Landscape card image (1200x630) as JPEG under Bluesky's ~1 MB blob limit."""
     from PIL import Image
     try:
-        raw = fetch(f"{BASE}/pins/{slug}.png")
+        raw = fetch(f"{BASE}/cards/{slug}.png")
     except Exception as e:
-        print(f"no pin image for {slug}: {e}")
+        print(f"no card image for {slug}: {e}")
         return None
     img = Image.open(io.BytesIO(raw)).convert("RGB")
-    img.thumbnail((1000, 1000))
+    img.thumbnail((1200, 1200))
     out = io.BytesIO()
     img.save(out, "JPEG", quality=85)
     return out.getvalue()
