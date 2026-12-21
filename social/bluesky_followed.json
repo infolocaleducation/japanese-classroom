@@ -1,0 +1,64 @@
+{
+  "followed": [
+    {
+      "did": "did:plc:qq6yqkmxvcufbjl2kxva3dnp",
+      "handle": "thenextgenlib.bsky.social",
+      "date": "2026-12-21",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:la3zeg7mayavm7b7inkhgfuj",
+      "handle": "anetawayfinder.bsky.social",
+      "date": "2026-12-21",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:oydgqhi7wyhcelcrwjptnjqg",
+      "handle": "michellebrown8.bsky.social",
+      "date": "2026-12-21",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:gyuvalsao67xhbdtivvxijs6",
+      "handle": "m-mabrucco.bsky.social",
+      "date": "2026-12-21",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:uvektrli3d3vju5qatzgey7j",
+      "handle": "yougotschooledcg.bsky.social",
+      "date": "2026-12-21",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:gkgncnmhmnluxf3hd6bjuyf7",
+      "handle": "suecowley.bsky.social",
+      "date": "2026-12-21",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:lhix3ly5xfvgtksrifgyji5q",
+      "handle": "drtlovesbooks.bsky.social",
+      "date": "2026-12-21",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:koebjz6wvozdf5zeran77p46",
+      "handle": "hazelmpinner.bsky.social",
+      "date": "2026-12-21",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:jjcwkhjdf2hzj6ty3qg63zje",
+      "handle": "techforeveryone.bsky.social",
+      "date": "2026-12-21",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:ppufopziv6hni2tzitcv3uzk",
+      "handle": "middleweb.bsky.social",
+      "date": "2026-12-21",
+      "via": "#edusky"
+    }
+  ]
+}
