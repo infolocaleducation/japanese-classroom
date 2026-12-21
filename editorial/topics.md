@@ -3,7 +3,6 @@
 Pick the first unchecked topic in Backlog each run (skip any already published). Add ideas you discover.
 
 ## Backlog (highest overseas interest first)
-- [ ] Walking to school in groups (shūdan tōkō) and children's independence
 - [ ] Moral education (tokubetsu no kyōka dōtoku): what is taught and how
 - [ ] The Period for Inquiry-Based Cross-Disciplinary Study (sōgōteki na tankyū no jikan)
 - [ ] Disaster drills and disaster education (bōsai kyōiku)
@@ -30,6 +29,7 @@ Pick the first unchecked topic in Backlog each run (skip any already published).
 - [ ] Building class community in the first weeks: how Japanese teachers start the school year (gakkyū-zukuri) ("classroom community building" and "SEL in the first six weeks" are common searches)
 - [ ] Heat safety in Japanese schools: WBGT rules for PE, sports day and outdoor play (boards of education now set heat-index cut-offs, e.g. Matsuyama 2025; heat is a growing concern for schools worldwide)
 - [ ] Mixed-age groups (tate-wari): how Japanese schools pair older and younger children all year (undōkai colour teams cross grades; strong interest in buddy/peer mentoring programmes abroad)
+- [ ] Kodomo 110-ban and community watch: how Japanese neighbourhoods keep children safe (police list ~11,000 locations in Ibaraki alone; pairs with the walking-to-school article)
 - [ ] Resource rooms (tsūkyū): how Japanese children get part-time support while staying in their own class (230,405 pupils in fiscal 2024, up 27,029 in a year; explained for foreign families in a 2026 TokyoDev article)
 
 ## Published
@@ -44,3 +44,4 @@ Pick the first unchecked topic in Backlog each run (skip any already published).
 - 2026-12-14 japanese-shokuiku-food-education — Shokuiku: How Japanese Schools Teach Children About Food
 - 2026-12-16 japanese-sports-day-undokai — How Japanese Schools Plan Sports Day (Undōkai) Together
 - 2026-12-18 japanese-inclusive-classroom-universal-design — Inclusive Classrooms in Japan: How Teachers Use Universal Design
+- 2026-12-21 japanese-children-walk-to-school-groups — Why Japanese Kids Walk to School Alone

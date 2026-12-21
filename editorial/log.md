@@ -24,3 +24,4 @@ Each automated role adds one line per run, newest at the bottom:
 - 2026-12-21 [setup] Bluesky auto-posting: one article a day at 22:07 JST (bluesky.py, workflow bluesky.yml), 11 drafted posts queued
 - 2026-12-21 [setup] Landscape 1200x630 link cards (dist/cards/) for og:image and Bluesky; pins stay for Pinterest
 - 2026-12-21 [setup] Bluesky: re-posted what-is-tokkatsu with the landscape card; daily follow of up to 10 teachers (bluesky_follow.py)
+- 2026-12-21 [editor] Published japanese-children-walk-to-school-groups
