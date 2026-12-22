@@ -66,7 +66,7 @@ A case report published by the Ishikawa Prefectural Education Centre describes h
 
 You do not need a Japanese school calendar to borrow the useful parts. The undōkai has already been adapted abroad: in 2018, Japan Overseas Cooperation Volunteers held a Japanese-style sports day at an elementary school in Malawi, where children first practised lining up and following rules, and local teachers were trained so they could lead it the following year. In Timor-Leste, JICA volunteers ran a third undōkai for about 60 students from four schools in 2024, aiming to build responsibility and cooperation.
 
-1. **Make mixed-age teams.** Put one class from each year group into each team. Teammates who would never normally meet now cheer for each other.
+1. **Make mixed-age teams.** Put one class from each year group into each team. Teammates who would never normally meet now cheer for each other. Many Japanese neighbourhoods use mixed-age groups in the same way for the [walk to school](japanese-children-walk-to-school-groups.html).
 2. **Give the oldest students real jobs.** Let your top year form a small committee: announcers, equipment crew, team captains, a cheer leader per team, helpers for the youngest children. Keep the jobs small enough to manage.
 3. **Hold a planning meeting first.** Use the three-step lesson above: what did last year's leaders do, what will make it a success, what is my personal goal? (A [class meeting](what-is-tokkatsu.html) format works well.)
 4. **Choose events where everyone takes part.** Favour team events such as beanbag toss, tug-of-war, giant ball relays and whole-class dances over a few star sprinters.

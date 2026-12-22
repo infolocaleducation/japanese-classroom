@@ -1,5 +1,5 @@
 ---
-title: "Why Japanese Kids Walk to School Alone: The Group System Behind It"
+title: Why Japanese Kids Walk to School Alone: The Group System Behind It
 description: Japanese six-year-olds walk to school without parents. Here is how neighbourhood walking groups, set routes and community volunteers make it work.
 date: 2026-12-21
 tag: Daily routines

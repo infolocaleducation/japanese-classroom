@@ -50,7 +50,7 @@ A typical day for a yōgo teacher in a Japanese elementary school might include:
 | Time | What happens |
 |---|---|
 | Before school starts | Checks the health observation reports from homerooms (homeroom teachers note who is absent or unwell each morning) |
-| Morning | First aid for injuries from the walk to school and morning break; calls to families for children with a fever |
+| Morning | First aid for injuries from the [walk to school](japanese-children-walk-to-school-groups.html) and morning break; calls to families for children with a fever |
 | During lessons | Children sent from class with headaches or stomach aches; a quiet chat with a child who keeps coming back |
 | Lunch and break | The busiest time: injuries from the playground, nosebleeds |
 | Afternoon | Teaching a health lesson with a homeroom teacher, or preparing for the annual health checks |

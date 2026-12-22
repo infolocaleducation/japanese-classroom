@@ -1,6 +1,6 @@
 ---
 title: 15 Japanese Classroom Routines You Can Use Tomorrow
-description: From the morning meeting to student-run lunch duty, these are the daily routines Japanese schools use to let children run their own classroom, with a quick way to adapt each one.
+description: Morning meetings, daily leaders, class jobs, lunch duty: 15 routines Japanese schools use to let students run the classroom, each with a quick way to adapt it.
 date: 2026-12-10
 tag: Routines
 minutes: 9

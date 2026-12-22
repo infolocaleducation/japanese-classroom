@@ -31,6 +31,9 @@ Pick the first unchecked topic in Backlog each run (skip any already published).
 - [ ] Mixed-age groups (tate-wari): how Japanese schools pair older and younger children all year (undōkai colour teams cross grades; strong interest in buddy/peer mentoring programmes abroad)
 - [ ] Kodomo 110-ban and community watch: how Japanese neighbourhoods keep children safe (police list ~11,000 locations in Ibaraki alone; pairs with the walking-to-school article)
 - [ ] Resource rooms (tsūkyū): how Japanese children get part-time support while staying in their own class (230,405 pupils in fiscal 2024, up 27,029 in a year; explained for foreign families in a 2026 TokyoDev article)
+- [ ] Movement breaks the Japanese way: rajio taisō and short exercise routines in the school day ("brain breaks" is a heavily covered teacher search: Edutopia, Teach Starter, HMH lists)
+- [ ] Reflection (furikaeri): how Japanese students look back after lessons and events, with a sheet to try ("exit tickets" and "ways to end a lesson" are common searches: Edutopia, NSTA)
+- [ ] Gratitude and kindness in Japanese classes: end-of-day thank-yous and thank-you boards (photo: thank-you-board) ("teaching gratitude in elementary" is covered by Greater Good in Education and Edutopia)
 
 ## Published
 - 2026-12-09 what-is-tokkatsu — What Is Tokkatsu?

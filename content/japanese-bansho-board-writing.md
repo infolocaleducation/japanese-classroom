@@ -72,7 +72,7 @@ You do not need a chalkboard. A whiteboard, an interactive board or a large shee
 6. **Write the summary with the class.** Ask students to put the answer to the goal into words, and write their wording.
 7. **Photograph the board.** It becomes a record of the lesson for you, for absent students and for colleagues.
 
-**Cautions:** A planned board is not a script. Japanese teachers plan the layout but fill it with what students actually say, and the board often looks spontaneous for that reason. Check that your colours and handwriting are readable for students with visual difficulties.
+**Cautions:** A planned board is not a script. Japanese teachers plan the layout but fill it with what students actually say, and the board often looks spontaneous for that reason. Check that your colours and handwriting are readable for students with visual difficulties. For more ways to plan one lesson for every learner, see [Inclusive Classrooms in Japan](japanese-inclusive-classroom-universal-design.html).
 
 ## Common questions
 

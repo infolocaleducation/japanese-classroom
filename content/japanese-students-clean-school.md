@@ -1,6 +1,6 @@
 ---
-title: Why Japanese Students Clean Their Own Schools (and How to Start in Your Classroom)
-description: In Japan, students clean classrooms, hallways and sometimes toilets every day. Here is how school cleaning (o-sōji) really works, what it is meant to teach, the myths to ignore, and a simple way to try it with your class.
+title: Why Japanese Students Clean Their Own Schools (and How to Start)
+description: Japanese school cleaning (o-sōji) explained: how students clean classrooms every day, what it teaches, a myth to ignore, and a 10-minute routine to try.
 date: 2026-12-09
 tag: Daily routines
 minutes: 6
@@ -21,7 +21,7 @@ Ask people abroad what they know about Japanese schools and one answer comes up 
 In most Japanese elementary and junior high schools there is a short cleaning time almost every day, often around 15–20 minutes, either after lunch or at the end of the school day. The exact schedule differs from school to school.
 
 - **Students work in small groups.** Each class is divided into groups (*han*), and each group is assigned an area: their own classroom, a stretch of corridor, the stairs, a special classroom, the school grounds, and in some schools the toilets.
-- **Areas rotate.** Groups change areas every week or two, so everyone does every job over time.
+- **Areas rotate.** Groups change areas every week or two, so everyone does every job over time, much like the rotating lunch duty in [Kyūshoku: How Japanese School Lunch Became a Daily Lesson](japanese-school-lunch-kyushoku.html).
 - **Everyone takes part.** There is no "cleaning team" of selected students. Teachers usually clean alongside their students.
 - **There is a routine.** Desks are pushed to the back, the floor is swept, cloths are rinsed and floors wiped, desks moved back, then the other half is done. Many schools play music over the PA system to signal the start and end.
 - **Bigger cleans happen at the end of term**, when classes spend longer cleaning more thoroughly before a holiday.
@@ -44,7 +44,7 @@ Researchers at the University of Tokyo point out that school cleaning is not a s
 You do not need to copy everything. A small, consistent routine captures most of the value.
 
 1. **Start with your own classroom only.** Leave corridors and bathrooms to staff.
-2. **Make groups of 4–5 and name the jobs.** For example: sweep the floor, wipe desks, tidy shelves, empty bins, clean the whiteboard.
+2. **Make groups of 4–5 and name the jobs.** Japanese classes use the same small groups (*han*) for lunch and projects too (see [15 Japanese Classroom Routines](japanese-classroom-routines.html)). For example: sweep the floor, wipe desks, tidy shelves, empty bins, clean the whiteboard.
 3. **Post a rotation chart.** Rotate jobs weekly so nobody is stuck with the same task.
 4. **Keep it short and fixed.** 10 minutes at the same time every day. Use a song or timer as the start and stop signal.
 5. **Clean with them.** In Japan, the teacher working alongside the students sends the message that this is everyone's job, not a punishment.
