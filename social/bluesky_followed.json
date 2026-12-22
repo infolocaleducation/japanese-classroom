@@ -119,6 +119,66 @@
       "handle": "mrneibauer.bsky.social",
       "date": "2026-12-21",
       "via": "#edusky"
+    },
+    {
+      "did": "did:plc:fx5qd75zn5agnvfa2s2yqjuq",
+      "handle": "classtechtips.com",
+      "date": "2026-12-22",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:bojmet4wbfkvvy5tnojvzlai",
+      "handle": "ericcurts.bsky.social",
+      "date": "2026-12-22",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:qxug7p5wovf6anq2xqvfbmw5",
+      "handle": "tessera.ink",
+      "date": "2026-12-22",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:6iclal4dl656mhnbdsoggrst",
+      "handle": "mrbchemnhs.bsky.social",
+      "date": "2026-12-22",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:cm2laazrwnv76xdgldwj7k6u",
+      "handle": "gregschwanbeck.bsky.social",
+      "date": "2026-12-22",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:e2nxhl3a4fz7rfzgg5jsmqc4",
+      "handle": "mysilentmind.bsky.social",
+      "date": "2026-12-22",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:ivlcjrpfpl5vv4po3hallnj5",
+      "handle": "techlearning.bsky.social",
+      "date": "2026-12-22",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:m76yt3rf5qajtejplmiw4zl3",
+      "handle": "mattgresick.bsky.social",
+      "date": "2026-12-22",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:fm7cywk43upnqj7cu65lfnuj",
+      "handle": "jacquiearlyed.bsky.social",
+      "date": "2026-12-22",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:yxhiiynhrd2oifqcazctiv5v",
+      "handle": "menopauseinschools.bsky.social",
+      "date": "2026-12-22",
+      "via": "#edusky"
     }
   ]
 }
