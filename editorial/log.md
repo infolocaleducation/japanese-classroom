@@ -26,3 +26,4 @@ Each automated role adds one line per run, newest at the bottom:
 - 2026-12-21 [setup] Bluesky: re-posted what-is-tokkatsu with the landscape card; daily follow of up to 10 teachers (bluesky_follow.py)
 - 2026-12-21 [editor] Published japanese-children-walk-to-school-groups
 - 2026-12-22 [seo] Shortened title/description of japanese-students-clean-school and description of japanese-classroom-routines; removed literal quote marks from titles (japanese-children-walk-to-school-groups showed them in <title>); new internal links in japanese-students-clean-school (kyushoku, routines), japanese-school-nurse-yogo-teacher and japanese-sports-day-undokai (to japanese-children-walk-to-school-groups), japanese-bansho-board-writing (to japanese-inclusive-classroom-universal-design); 3 backlog topics added (movement breaks/rajio taisō, furikaeri reflection, gratitude and kindness); 5 source links checked, none broken
+- 2026-12-23 [editor] Published japanese-moral-education-dotoku

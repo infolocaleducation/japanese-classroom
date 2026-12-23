@@ -3,7 +3,6 @@
 Pick the first unchecked topic in Backlog each run (skip any already published). Add ideas you discover.
 
 ## Backlog (highest overseas interest first)
-- [ ] Moral education (tokubetsu no kyōka dōtoku): what is taught and how
 - [ ] The Period for Inquiry-Based Cross-Disciplinary Study (sōgōteki na tankyū no jikan)
 - [ ] Disaster drills and disaster education (bōsai kyōiku)
 - [ ] Club activities (bukatsu) and the current reform to community clubs
@@ -34,6 +33,8 @@ Pick the first unchecked topic in Backlog each run (skip any already published).
 - [ ] Movement breaks the Japanese way: rajio taisō and short exercise routines in the school day ("brain breaks" is a heavily covered teacher search: Edutopia, Teach Starter, HMH lists)
 - [ ] Reflection (furikaeri): how Japanese students look back after lessons and events, with a sheet to try ("exit tickets" and "ways to end a lesson" are common searches: Edutopia, NSTA)
 - [ ] Gratitude and kindness in Japanese classes: end-of-day thank-yous and thank-you boards (photo: thank-you-board) ("teaching gratitude in elementary" is covered by Greater Good in Education and Edutopia)
+- [ ] Role play in moral lessons (yakuwari engi): how Japanese teachers use short dramatisations to explore values (MEXT lists it as a key method; UK Churchill Fellowship materials "Stories for Thinking and Discussion")
+- [ ] Media literacy and "information morals" in Japanese schools (MEXT's 2026 working group proposes expanding it; SNS use among pupils ~60%)
 
 ## Published
 - 2026-12-09 what-is-tokkatsu — What Is Tokkatsu?
@@ -48,3 +49,4 @@ Pick the first unchecked topic in Backlog each run (skip any already published).
 - 2026-12-16 japanese-sports-day-undokai — How Japanese Schools Plan Sports Day (Undōkai) Together
 - 2026-12-18 japanese-inclusive-classroom-universal-design — Inclusive Classrooms in Japan: How Teachers Use Universal Design
 - 2026-12-21 japanese-children-walk-to-school-groups — Why Japanese Kids Walk to School Alone
+- 2026-12-23 japanese-moral-education-dotoku — Moral Education in Japan: What Is Taught and How a Lesson Works
