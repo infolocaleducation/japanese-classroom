@@ -239,6 +239,66 @@
       "handle": "riseedumag.bsky.social",
       "date": "2026-12-23",
       "via": "#edusky"
+    },
+    {
+      "did": "did:plc:nddt55hnwb4tr5caaenwayde",
+      "handle": "teka21.bsky.social",
+      "date": "2026-12-24",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:ktjnjvsgbdip3lluyue4ptmr",
+      "handle": "mrvalencia24.bsky.social",
+      "date": "2026-12-24",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:j4zweoqtou5pd4v63gv6nwnx",
+      "handle": "arignoteapp.bsky.social",
+      "date": "2026-12-24",
+      "via": "#teachers"
+    },
+    {
+      "did": "did:plc:eosem4radimfjm2smlbccjad",
+      "handle": "tcea.org",
+      "date": "2026-12-24",
+      "via": "#teachers"
+    },
+    {
+      "did": "did:plc:kbah5gxy33xwgv5qngq5sfa6",
+      "handle": "why-edify.bsky.social",
+      "date": "2026-12-24",
+      "via": "#teachers"
+    },
+    {
+      "did": "did:plc:2gwodhh7hhacaxs3bcwhxvv5",
+      "handle": "ka83k.bsky.social",
+      "date": "2026-12-24",
+      "via": "#teachers"
+    },
+    {
+      "did": "did:plc:qwignu4lcceqicru62cv2gt7",
+      "handle": "em-mathshub.bsky.social",
+      "date": "2026-12-24",
+      "via": "#teachers"
+    },
+    {
+      "did": "did:plc:lb4zalc7xkq5ejoja2thbo2t",
+      "handle": "creativeon11th.bsky.social",
+      "date": "2026-12-24",
+      "via": "#teachers"
+    },
+    {
+      "did": "did:plc:5rsby4h57omng3wumf7ks5bi",
+      "handle": "markwestonphd.bsky.social",
+      "date": "2026-12-24",
+      "via": "#teachers"
+    },
+    {
+      "did": "did:plc:nptub73lgjbrhgih2p76zzvt",
+      "handle": "dailydelta.org",
+      "date": "2026-12-24",
+      "via": "#mathsky"
     }
   ]
 }
