@@ -299,6 +299,66 @@
       "handle": "dailydelta.org",
       "date": "2026-12-24",
       "via": "#mathsky"
+    },
+    {
+      "did": "did:plc:h5sb5fe7rgog52awmlrcnivw",
+      "handle": "drpam.bsky.social",
+      "date": "2026-12-25",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:va3o3epdtf54qz7xqasmvi2s",
+      "handle": "kquist.bsky.social",
+      "date": "2026-12-25",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:tm646be4yy4sqzbvlss2rmqp",
+      "handle": "unityseries.bsky.social",
+      "date": "2026-12-25",
+      "via": "#teachers"
+    },
+    {
+      "did": "did:plc:ishfoh6z4zr4kucikm2c5s7f",
+      "handle": "veganjackson.bsky.social",
+      "date": "2026-12-25",
+      "via": "#mathsky"
+    },
+    {
+      "did": "did:plc:qh4kfceayvvnb5hzidnvocx5",
+      "handle": "mathgalileo.bsky.social",
+      "date": "2026-12-25",
+      "via": "#mathsky"
+    },
+    {
+      "did": "did:plc:yyawesjf4cocqjkesmzdlf2p",
+      "handle": "mikejacobs.bsky.social",
+      "date": "2026-12-25",
+      "via": "#mathsky"
+    },
+    {
+      "did": "did:plc:6wbgv6zkcslhx65gm7ceghml",
+      "handle": "amkasprzyk.bsky.social",
+      "date": "2026-12-25",
+      "via": "#mathsky"
+    },
+    {
+      "did": "did:plc:jh3s6wiqtg5xsfll53ldcs5q",
+      "handle": "m4th5.bsky.social",
+      "date": "2026-12-25",
+      "via": "#mathsky"
+    },
+    {
+      "did": "did:plc:saqu2qo6zwvmvoemn3kk6f5r",
+      "handle": "mathforge.org",
+      "date": "2026-12-25",
+      "via": "#mathsky"
+    },
+    {
+      "did": "did:plc:ulooyxsddue5iug4wt6evexi",
+      "handle": "courtneygibbons.phd",
+      "date": "2026-12-25",
+      "via": "#mathsky"
     }
   ]
 }
