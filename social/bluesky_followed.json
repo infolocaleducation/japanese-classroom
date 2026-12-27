@@ -419,6 +419,66 @@
       "handle": "survivorliteracy.com",
       "date": "2026-12-26",
       "via": "#SEL"
+    },
+    {
+      "did": "did:plc:fggiqcch67ubukrlvibgebvv",
+      "handle": "exheadteacher.bsky.social",
+      "date": "2026-12-27",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:4mcyywcrdt3kjyukh2dymb55",
+      "handle": "readmeastoryink.bsky.social",
+      "date": "2026-12-27",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:7nnjvnyzx6bxparchrfqqh46",
+      "handle": "katherinestiles.org",
+      "date": "2026-12-27",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:f7nfvma4oivfdrrkru2no3fe",
+      "handle": "markgoodrich.bsky.social",
+      "date": "2026-12-27",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:aa7buk6xvboy4cxo3exqu7kn",
+      "handle": "judimoreillon.bsky.social",
+      "date": "2026-12-27",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:mlzzzsz2vkudg5bpjpa3pla2",
+      "handle": "kstjarre.bsky.social",
+      "date": "2026-12-27",
+      "via": "#teachers"
+    },
+    {
+      "did": "did:plc:h2gpcxllkrxedqdvzmg2jqth",
+      "handle": "bopmanteaching.bsky.social",
+      "date": "2026-12-27",
+      "via": "#teachers"
+    },
+    {
+      "did": "did:plc:bkwz2y47mj7t7dah4qigtnbm",
+      "handle": "sun-jester.bsky.social",
+      "date": "2026-12-27",
+      "via": "#mathsky"
+    },
+    {
+      "did": "did:plc:jyfxhlxdxklybkf7a3kjvegt",
+      "handle": "markezrastokes.bsky.social",
+      "date": "2026-12-27",
+      "via": "#SEL"
+    },
+    {
+      "did": "did:plc:ub4zulzzgdun6rv5mvosz6gb",
+      "handle": "ctdrobinson.bsky.social",
+      "date": "2026-12-27",
+      "via": "#SEL"
     }
   ]
 }
