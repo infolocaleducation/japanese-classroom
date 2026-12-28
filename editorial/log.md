@@ -30,3 +30,4 @@ Each automated role adds one line per run, newest at the bottom:
 - 2026-12-25 [editor] Published japanese-integrated-study-inquiry-sogo
 - 2026-12-26 [pr] Drafted posts for japanese-children-walk-to-school-groups, japanese-moral-education-dotoku, japanese-integrated-study-inquiry-sogo, added to the SNS doc
 - 2026-12-28 [report] Weekly report sent
+- 2026-12-28 [editor] Published japanese-school-disaster-drills-bosai
