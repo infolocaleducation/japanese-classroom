@@ -479,6 +479,66 @@
       "handle": "ctdrobinson.bsky.social",
       "date": "2026-12-27",
       "via": "#SEL"
+    },
+    {
+      "did": "did:plc:6fwwbv6k4ncrjeqh64iscmgi",
+      "handle": "chrismartell.bsky.social",
+      "date": "2026-12-28",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:z34a3n4mconzrlz3ezxbailx",
+      "handle": "dannynic.bsky.social",
+      "date": "2026-12-28",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:gvomk24osqbezmry4sbsb5ws",
+      "handle": "adeloramirezauthor.bsky.social",
+      "date": "2026-12-28",
+      "via": "#teachers"
+    },
+    {
+      "did": "did:plc:fimawvu3hpiybs6lc2p6mmgj",
+      "handle": "amp.corpora.inc",
+      "date": "2026-12-28",
+      "via": "#mathsky"
+    },
+    {
+      "did": "did:plc:vhljf2q5ywln4sflbma4x2cs",
+      "handle": "mathnerd1729.bsky.social",
+      "date": "2026-12-28",
+      "via": "#mathsky"
+    },
+    {
+      "did": "did:plc:agdj6zjpovzc6j3p63vjcxrb",
+      "handle": "dfprovine.bsky.social",
+      "date": "2026-12-28",
+      "via": "#mathsky"
+    },
+    {
+      "did": "did:plc:ng2h33btkrha2ij3gotiqs34",
+      "handle": "msdimaria.bsky.social",
+      "date": "2026-12-28",
+      "via": "#mathsky"
+    },
+    {
+      "did": "did:plc:ze6pazjwgkfqi2ldqheumv7u",
+      "handle": "kaiewrites.bsky.social",
+      "date": "2026-12-28",
+      "via": "#teachersky"
+    },
+    {
+      "did": "did:plc:miwmd6jcu3dsysbfuwhmjbgt",
+      "handle": "davidpblross.bsky.social",
+      "date": "2026-12-28",
+      "via": "#SEL"
+    },
+    {
+      "did": "did:plc:53oufm2vlrw34nglsgmke3mf",
+      "handle": "youngmindmasters.bsky.social",
+      "date": "2026-12-28",
+      "via": "#SEL"
     }
   ]
 }
