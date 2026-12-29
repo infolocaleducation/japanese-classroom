@@ -539,6 +539,66 @@
       "handle": "youngmindmasters.bsky.social",
       "date": "2026-12-28",
       "via": "#SEL"
+    },
+    {
+      "did": "did:plc:4o3pbsjh3xgwvkps622g3cao",
+      "handle": "profjreppertsau.bsky.social",
+      "date": "2026-12-29",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:t77uhpwagn3wdg7ccww25tx7",
+      "handle": "hkperkinson.bsky.social",
+      "date": "2026-12-29",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:k4i6qqij7v57vm34jmiwcx4g",
+      "handle": "mstewartscience.bsky.social",
+      "date": "2026-12-29",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:v3xmat7l4clw3k7mmufi5sg2",
+      "handle": "thewritedebrac.bsky.social",
+      "date": "2026-12-29",
+      "via": "#SEL"
+    },
+    {
+      "did": "did:plc:czbeffc77u66xrpt2owl7dqs",
+      "handle": "andreamack.bsky.social",
+      "date": "2026-12-29",
+      "via": "#SEL"
+    },
+    {
+      "did": "did:plc:jcfliuod4cfdjh4yp5i6pzxg",
+      "handle": "heatherstigall7.bsky.social",
+      "date": "2026-12-29",
+      "via": "#SEL"
+    },
+    {
+      "did": "did:plc:g6z7eyq4blxze7qafypdyk3b",
+      "handle": "erin-eh-austin.bsky.social",
+      "date": "2026-12-29",
+      "via": "#classroommanagement"
+    },
+    {
+      "did": "did:plc:dhyzzxqrca7i4ftqb34qfleu",
+      "handle": "newteachertalk.bsky.social",
+      "date": "2026-12-29",
+      "via": "#classroommanagement"
+    },
+    {
+      "did": "did:plc:2soewunrmaohy7c2gvqgezsa",
+      "handle": "teachmag.bsky.social",
+      "date": "2026-12-29",
+      "via": "#classroommanagement"
+    },
+    {
+      "did": "did:plc:vkt5gleupurim2cg4a4bcr2r",
+      "handle": "allschools.bsky.social",
+      "date": "2026-12-29",
+      "via": "#classroommanagement"
     }
   ]
 }
