@@ -1,6 +1,6 @@
 ---
 title: Bansho: How Japanese Teachers Plan the Blackboard (Layout to Copy)
-description: In Japan, the board is planned as carefully as the lesson. What bansho is, why teachers use it, what a real board looks like, and a simple layout to try tomorrow.
+description: In Japan, the board is planned as carefully as the lesson. What bansho is, why teachers use it, what a real board looks like, and a simple layout to try.
 date: 2026-12-10
 tag: Teaching
 minutes: 8

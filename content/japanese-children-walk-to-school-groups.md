@@ -70,6 +70,7 @@ You may not be able to copy the whole system, especially where schools are far f
 4. **Build a ring of adults.** Recruit parents, grandparents and local shops as fixed-point watchers rather than escorts. A simple sticker for "safe places to ask for help" makes the network visible to children.
 5. **Practise greetings.** Japanese handouts ask children to greet crossing guards and drivers. It builds relationships that make the street safer.
 6. **Review together.** Let leaders report problems at a class meeting or council, the same way Japanese classes discuss daily [routines](japanese-classroom-routines.html).
+7. **Plan for emergencies too.** The same route map helps if children ever need to be handed back to families after a disaster; our article on [Japanese school disaster drills](japanese-school-disaster-drills-bosai.html) explains how schools practise this.
 
 **Cautions:** Check your local law and school policy on children walking without adults; rules differ widely. Make the scheme optional and avoid the Japanese pitfalls: unfair duty rotas, pressure on families who opt out, and conflicts inside groups that no adult notices. Children with additional needs may need a different plan.
 

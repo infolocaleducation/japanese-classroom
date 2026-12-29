@@ -1,5 +1,5 @@
 ---
-title: "The Japanese Problem-Solving Maths Lesson: 4 Phases and How to Try Them"
+title: Japanese Problem-Solving Maths Lesson: 4 Phases and How to Try Them
 description: Japanese maths lessons often start with one problem, not a demonstration. The four phases (hatsumon, kikan-shidō, neriage, matome) and how to try them.
 date: 2026-12-11
 tag: Teaching

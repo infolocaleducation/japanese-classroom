@@ -27,9 +27,11 @@ The Course of Study groups tokkatsu into a few areas. In elementary school there
 | Classroom activities | Weekly class meetings (*gakkyūkai*) where students discuss and decide on class problems and plans; class jobs; guidance on daily life and on their own future |
 | Student council | Students elected from each grade plan school-wide activities and propose changes to school life |
 | Club activities | Children of different ages pursue a shared interest together (elementary school) |
-| School events | Sports day, ceremonies, school trips, cultural festivals, volunteer days |
+| School events | [Sports day](japanese-sports-day-undokai.html), ceremonies, school trips, cultural festivals, volunteer days |
 
 Daily routines such as [morning and end-of-day homeroom meetings](japanese-classroom-routines.html), [serving school lunch](japanese-school-lunch-kyushoku.html) and [cleaning the school](japanese-students-clean-school.html) are also commonly organised as part of this framework. In junior high and high school, club activities move outside the formal tokkatsu curriculum, but the other areas continue.
+
+Tokkatsu is not the only student-centred time in the Japanese timetable: see our articles on [moral education](japanese-moral-education-dotoku.html) and [sōgō inquiry projects](japanese-integrated-study-inquiry-sogo.html).
 
 What ties these together is not the activity itself but the approach: **students do the planning, deciding and reflecting, and the teacher designs the conditions for that to happen.**
 

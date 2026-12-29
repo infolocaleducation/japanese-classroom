@@ -36,6 +36,9 @@ Pick the first unchecked topic in Backlog each run (skip any already published).
 - [ ] Community partnerships: how Japanese schools work with local groups, seniors and businesses (every sōgō plan depends on them; "community partnerships in schools" is a common search)
 - [ ] Parent handover drills (hikiwatashi kunren): how Japanese schools return children to families after a disaster (MEXT 2012 manual guide sets rules; 41.1% of schools drill with parents, FY2023)
 - [ ] Media literacy and "information morals" in Japanese schools (MEXT's 2026 working group proposes expanding it; SNS use among pupils ~60%)
+- [ ] Solving class conflicts together: how Japanese class meetings help children settle problems ("conflict resolution activities" for elementary is heavily covered by Edutopia, TeacherVision and Teach Starter)
+- [ ] Homework in Japanese elementary schools: daily reading aloud, kanji drills and summer projects (jiyū kenkyū) (Nippon.com and Japan Times cover the summer-homework debate; "homework policy" is a common teacher search)
+- [ ] Teacher workload reform (hatarakikata kaikaku): how Japan is trying to cut teachers' hours (Japan Times 2025 overtime coverage and an English Digital Agency dashboard; teacher workload is a global concern)
 
 ## Published
 - 2026-12-09 what-is-tokkatsu — What Is Tokkatsu?

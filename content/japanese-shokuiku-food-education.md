@@ -21,7 +21,7 @@ This article explains what shokuiku is for, who leads it, what it looks like in 
 
 **It is national policy, not a school's hobby.** The Basic Act on Shokuiku (Act No. 63 of 2005) sets out principles for food education and the responsibilities of national and local government. It aims at healthier citizens, respect for traditional food culture, support for farming and fishing communities and higher food self-sufficiency, and it calls for a national movement across homes, schools and communities. A national Basic Program for shokuiku, drawn up under the Act, sets measurable targets.
 
-**It is written into the curriculum.** Japan's Course of Study (the national curriculum) first named the promotion of shokuiku in its General Provisions in the 2008 revision, and the 2017 revision placed it more clearly. Food education is to happen "through the school's educational activities as a whole": in PE and health, home economics and special activities (*tokkatsu*), but also in every subject and in moral education.
+**It is written into the curriculum.** Japan's Course of Study (the national curriculum) first named the promotion of shokuiku in its General Provisions in the 2008 revision, and the 2017 revision placed it more clearly. Food education is to happen "through the school's educational activities as a whole": in PE and health, home economics and special activities (*tokkatsu*), but also in every subject and in [moral education](japanese-moral-education-dotoku.html).
 
 **It has six clear goals.** MEXT's *Guide to Food-Related Guidance* (second revision, 2019) organises shokuiku around six perspectives:
 
@@ -53,7 +53,7 @@ A 2026 MEXT briefing on shokuiku shared examples from public schools. Here are s
 - **Growing lunch in Grade 2** (Senzoku Elementary School, Taitō, Tokyo). In life environment studies, second graders grow a traditional local leek (*Edo Senju negi*) with the help of a local leek wholesaler. After harvest the leeks go into school lunch, and the whole school learns about their nutrients.
 - **Social studies meets the menu** (Akasaka Elementary School, Minato, Tokyo). In fifth-grade social studies, the diet and nutrition teacher explains organic farming. Lunch then uses organic produce, and in home economics the children design and cook a miso soup to promote it.
 - **Learning before eating** (Shinmachi Elementary School, Kyoto). Before a lunch featuring a local Kyoto pepper, children had a lesson on Kyoto vegetables and eating local food.
-- **Inquiry with fishers** (Morodomi Junior High School, Saga). Lunch served a rare local fish, and third-year students investigated it in their inquiry-based study period and cooked it with help from local fishers.
+- **Inquiry with fishers** (Morodomi Junior High School, Saga). Lunch served a rare local fish, and third-year students investigated it in their [inquiry-based study period](japanese-integrated-study-inquiry-sogo.html) and cooked it with help from local fishers.
 
 MAFF's 2025 white paper adds a junior high example from Mashiki, Kumamoto: students led an "early to bed, early to rise, don't forget breakfast" campaign, made short recipe videos and kept logs of bedtime, media use and breakfast.
 

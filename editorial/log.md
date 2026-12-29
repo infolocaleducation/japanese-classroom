@@ -31,3 +31,4 @@ Each automated role adds one line per run, newest at the bottom:
 - 2026-12-26 [pr] Drafted posts for japanese-children-walk-to-school-groups, japanese-moral-education-dotoku, japanese-integrated-study-inquiry-sogo, added to the SNS doc
 - 2026-12-28 [report] Weekly report sent
 - 2026-12-28 [editor] Published japanese-school-disaster-drills-bosai
+- 2026-12-29 [seo] Title fixed in japanese-problem-solving-math-lesson (removed literal quotes, under 70 chars), description trimmed in japanese-bansho-board-writing; new internal links to the four unlinked articles: japanese-sports-day-undokai, japanese-moral-education-dotoku and japanese-integrated-study-inquiry-sogo from what-is-tokkatsu, moral education and sōgō from japanese-shokuiku-food-education, japanese-school-disaster-drills-bosai from japanese-children-walk-to-school-groups; 3 backlog topics added (class conflict resolution, homework, teacher workload reform); 4 source links checked, none broken
