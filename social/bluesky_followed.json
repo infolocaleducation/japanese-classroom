@@ -599,6 +599,66 @@
       "handle": "allschools.bsky.social",
       "date": "2026-12-29",
       "via": "#classroommanagement"
+    },
+    {
+      "did": "did:plc:nil5iovj6z75qr63uqxcstsy",
+      "handle": "ethicalschools.bsky.social",
+      "date": "2026-12-30",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:3j7tt2sitm6sr4j2qvljvjo4",
+      "handle": "mediabarber.bsky.social",
+      "date": "2026-12-30",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:t3ybkiicxvv5324wy4adw2ib",
+      "handle": "adriennegoss.bsky.social",
+      "date": "2026-12-30",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:w7kj54mjdxgkwpkcqjbkhdrw",
+      "handle": "katiebudrow.com",
+      "date": "2026-12-30",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:5spd6yu4qbhl3uwkqjtmhhmx",
+      "handle": "wamsleylab.bsky.social",
+      "date": "2026-12-30",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:vqrsmkpepnz2xtbsy3m4th6s",
+      "handle": "mrjohnsonstem.bsky.social",
+      "date": "2026-12-30",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:6lg572myz537z36usus7cfyn",
+      "handle": "thevogelman.bsky.social",
+      "date": "2026-12-30",
+      "via": "#teachers"
+    },
+    {
+      "did": "did:plc:lwecm5433nyufz4fozhcphsw",
+      "handle": "drkudyourcoach.bsky.social",
+      "date": "2026-12-30",
+      "via": "#teachers"
+    },
+    {
+      "did": "did:plc:pa7qh66jfhgfev77jyz7fogh",
+      "handle": "joshuagrochow.bsky.social",
+      "date": "2026-12-30",
+      "via": "#mathsky"
+    },
+    {
+      "did": "did:plc:yxyo3tr72b3e2caxy5qcidep",
+      "handle": "visualalgebra.bsky.social",
+      "date": "2026-12-30",
+      "via": "#mathsky"
     }
   ]
 }
