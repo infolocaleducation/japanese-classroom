@@ -3,7 +3,6 @@
 Pick the first unchecked topic in Backlog each run (skip any already published). Add ideas you discover.
 
 ## Backlog (highest overseas interest first)
-- [ ] Club activities (bukatsu) and the current reform to community clubs
 - [ ] The homeroom teacher system and class continuity
 - [ ] The contact notebook (renrakuchō) and school–parent communication
 - [ ] Student committees (iinkai katsudō): how children run parts of the school (photo: committee-poster)
@@ -39,6 +38,8 @@ Pick the first unchecked topic in Backlog each run (skip any already published).
 - [ ] Solving class conflicts together: how Japanese class meetings help children settle problems ("conflict resolution activities" for elementary is heavily covered by Edutopia, TeacherVision and Teach Starter)
 - [ ] Homework in Japanese elementary schools: daily reading aloud, kanji drills and summer projects (jiyū kenkyū) (Nippon.com and Japan Times cover the summer-homework debate; "homework policy" is a common teacher search)
 - [ ] Teacher workload reform (hatarakikata kaikaku): how Japan is trying to cut teachers' hours (Japan Times 2025 overtime coverage and an English Digital Agency dashboard; teacher workload is a global concern)
+- [ ] Elementary club time (kurabu katsudō): how Grade 4–6 children choose and run cross-grade clubs inside the school day (often confused with bukatsu abroad; part of tokkatsu in the Course of Study)
+- [ ] Senpai–kōhai mentoring: how older students teach younger ones in Japanese schools and clubs (Peter Cave's research on bukatsu as communities of practice; peer mentoring is a common search abroad)
 
 ## Published
 - 2026-12-09 what-is-tokkatsu — What Is Tokkatsu?
@@ -56,3 +57,4 @@ Pick the first unchecked topic in Backlog each run (skip any already published).
 - 2026-12-23 japanese-moral-education-dotoku — Moral Education in Japan: What Is Taught and How a Lesson Works
 - 2026-12-25 japanese-integrated-study-inquiry-sogo — Sōgō: How Japanese Schools Run 70 Hours a Year of Inquiry Projects
 - 2026-12-28 japanese-school-disaster-drills-bosai — How Japanese Schools Run Disaster Drills (and What to Borrow)
+- 2026-12-30 japanese-school-clubs-bukatsu-reform — Bukatsu: How Japan's School Clubs Work and Why They Are Changing
