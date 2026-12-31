@@ -659,6 +659,66 @@
       "handle": "visualalgebra.bsky.social",
       "date": "2026-12-30",
       "via": "#mathsky"
+    },
+    {
+      "did": "did:plc:5fnq2phbj5t3fy5zhyoada3b",
+      "handle": "modaresyapp.bsky.social",
+      "date": "2026-12-31",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:agqcfbroaqcwgesbh2s26v44",
+      "handle": "edtechdev.bsky.social",
+      "date": "2026-12-31",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:o3q6qcowfs3fosanl5pmaczi",
+      "handle": "curiouspolymath.bsky.social",
+      "date": "2026-12-31",
+      "via": "#mathsky"
+    },
+    {
+      "did": "did:plc:7jy6uix2a4zqcurzoxpxok4m",
+      "handle": "barbarafantechi.bsky.social",
+      "date": "2026-12-31",
+      "via": "#mathsky"
+    },
+    {
+      "did": "did:plc:gf6hcp5qxhjlkvu2rkdryklb",
+      "handle": "ourhomeroom.app",
+      "date": "2026-12-31",
+      "via": "#classroommanagement"
+    },
+    {
+      "did": "did:plc:izngx7elx6jigslxuvgfqs44",
+      "handle": "breakoutedu.com",
+      "date": "2026-12-31",
+      "via": "#classroommanagement"
+    },
+    {
+      "did": "did:plc:gtcxukonczwgmho6a44cnmxq",
+      "handle": "joanschoettler.bsky.social",
+      "date": "2026-12-31",
+      "via": "#elementaryteacher"
+    },
+    {
+      "did": "did:plc:2qhyfupsmjwgdgyrhun34all",
+      "handle": "mammapicks.bsky.social",
+      "date": "2026-12-31",
+      "via": "#elementaryteacher"
+    },
+    {
+      "did": "did:plc:dcdk326fmfiwnh5k5bvu6bwj",
+      "handle": "mrmict.bsky.social",
+      "date": "2026-12-31",
+      "via": "#elementaryteacher"
+    },
+    {
+      "did": "did:plc:l3pxtxmp35wq5vre5zgvuvd5",
+      "handle": "marciklein.bsky.social",
+      "date": "2026-12-31",
+      "via": "#elementaryteacher"
     }
   ]
 }
