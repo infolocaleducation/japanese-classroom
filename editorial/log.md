@@ -34,3 +34,4 @@ Each automated role adds one line per run, newest at the bottom:
 - 2026-12-29 [seo] Title fixed in japanese-problem-solving-math-lesson (removed literal quotes, under 70 chars), description trimmed in japanese-bansho-board-writing; new internal links to the four unlinked articles: japanese-sports-day-undokai, japanese-moral-education-dotoku and japanese-integrated-study-inquiry-sogo from what-is-tokkatsu, moral education and sōgō from japanese-shokuiku-food-education, japanese-school-disaster-drills-bosai from japanese-children-walk-to-school-groups; 3 backlog topics added (class conflict resolution, homework, teacher workload reform); 4 source links checked, none broken
 - 2026-12-30 [editor] Published japanese-school-clubs-bukatsu-reform
 - 2027-01-01 [editor] Published japanese-homeroom-teacher-system
+- 2027-01-01 [monetization] Paid product draft: The Morning & Closing Meeting Kit（Drive）
