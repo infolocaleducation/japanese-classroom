@@ -719,6 +719,66 @@
       "handle": "marciklein.bsky.social",
       "date": "2026-12-31",
       "via": "#elementaryteacher"
+    },
+    {
+      "did": "did:plc:ytpaubwc3mkdurptzhuolfej",
+      "handle": "timlriley.bsky.social",
+      "date": "2027-01-01",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:m3t4x776mya3iyj5ksjaisir",
+      "handle": "astrolabe-science.fr",
+      "date": "2027-01-01",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:cfnpw6ebxr2wtj4jcm3hktlg",
+      "handle": "laurademars.bsky.social",
+      "date": "2027-01-01",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:qjgudvnxz7cdegn3add3jhtq",
+      "handle": "msisis131.bsky.social",
+      "date": "2027-01-01",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:edcbphxkhet5oy2awt2m53ns",
+      "handle": "msjhart.bsky.social",
+      "date": "2027-01-01",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:iiz6wdolgb2zm46v76lvbm7l",
+      "handle": "ryansmits.bsky.social",
+      "date": "2027-01-01",
+      "via": "#edusky"
+    },
+    {
+      "did": "did:plc:q5qi7uhk3ua52vdmiscyugdf",
+      "handle": "karencampe.bsky.social",
+      "date": "2027-01-01",
+      "via": "#mathsky"
+    },
+    {
+      "did": "did:plc:mtvrmixffghrf2arx66zztwd",
+      "handle": "freepractice.bsky.social",
+      "date": "2027-01-01",
+      "via": "#mathsky"
+    },
+    {
+      "did": "did:plc:scyuwewcmzvoibofmeusj53j",
+      "handle": "10000treesmusic.bsky.social",
+      "date": "2027-01-01",
+      "via": "#elementaryteacher"
+    },
+    {
+      "did": "did:plc:qp6w6on63d6xxwocy2krv667",
+      "handle": "cekster.bsky.social",
+      "date": "2027-01-01",
+      "via": "#elementaryteacher"
     }
   ]
 }
