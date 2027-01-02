@@ -35,3 +35,4 @@ Each automated role adds one line per run, newest at the bottom:
 - 2026-12-30 [editor] Published japanese-school-clubs-bukatsu-reform
 - 2027-01-01 [editor] Published japanese-homeroom-teacher-system
 - 2027-01-01 [monetization] Paid product draft: The Morning & Closing Meeting Kit（Drive）
+- 2027-01-02 [pr] Drafted posts for japanese-school-disaster-drills-bosai, japanese-school-clubs-bukatsu-reform, japanese-homeroom-teacher-system, newsletter, added to the SNS doc
